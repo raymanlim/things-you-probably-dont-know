@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "你可能不知道的事 · Things You Probably Don't Know — George 的第一个 AI 项目",
+  "description": "你可能不知道的事 · Things You Don't Know Daily — George 的第一个 AI 项目",
   "scripts": {
     "import": "node scripts/import-codex.mjs",
     "check": "node scripts/check-content.mjs",

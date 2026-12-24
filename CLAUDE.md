@@ -1,4 +1,4 @@
-project: 你可能不知道的事 · Things You Probably Don't Know - 面向 12 岁站长 George 的中英双语冷知识科普站，粘土风，可朗读
+project: 你可能不知道的事 · Things You Don't Know Daily（TYDKD）- 面向 12 岁站长 George 的中英双语冷知识科普站，粘土风，可朗读
 stack: Astro 5.18.2 + Tailwind CSS 4.3.5 + TypeScript + Node 20 内容管线（zod 4.6.7 + sharp 0.34.5）+ Web Speech API + Cloudflare Workers（@astrojs/cloudflare 12 + wrangler 4.177.0）
 directory:
   scripts/: 内容管线与 Astro 启动包装（5 个文件：import-codex.mjs、check-content.mjs、lib.mjs、run-astro.mjs、overrides.json）

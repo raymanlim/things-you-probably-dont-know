@@ -230,7 +230,7 @@ function parsePilot(body) {
 function stripTitlePrefix(h1) {
   return h1
     .replace(/^\d{4}-\d{2}-\d{2}\s*/, '')
-    .replace(/^你可能不知道的事\s*[·•]\s*Things You Probably Don't Know\s*[—–-]\s*/i, '')
+    .replace(/^你可能不知道的事\s*[·•]\s*Things You (?:Probably )?Don't Know(?: Daily)?\s*[—–-]\s*/i, '')
     .replace(/^你可能不知道的事[：:]\s*/, '')
     .trim();
 }

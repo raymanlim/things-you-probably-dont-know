@@ -1,4 +1,4 @@
-# 你可能不知道的事 · Things You Probably Don't Know
+# 你可能不知道的事 · Things You Don't Know Daily
 
 George 的第一个 AI 项目。一个粘土风、中英双语、可以朗读的冷知识科普网站。
 每篇文章由 AI 助手 Codex 撰写，每一条都附出处。
