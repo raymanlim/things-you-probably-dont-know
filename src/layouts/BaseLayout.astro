@@ -20,7 +20,7 @@ const {
   image = '/covers/2026-12-23.webp',
   slug = '',
 } = Astro.props;
-const site = Astro.site ?? new URL('https://tydkd.pages.dev');
+const site = Astro.site ?? new URL('https://tydkd.raymanlim.us.ci');
 const ogImage = new URL(image, site).href;
 const slugs = getAllNotes().map((n) => n.slug);
 ---

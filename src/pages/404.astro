@@ -1,7 +1,7 @@
 ---
 // [INPUT]: 依赖 BaseLayout
 // [OUTPUT]: 404 页：粘土风提示语与回首页 / 随机一条按钮
-// [POS]: src/pages/ 的错误页。Astro 构建时生成 dist/404.html，Cloudflare Pages 自动识别。
+// [POS]: src/pages/ 的错误页。Astro 构建时生成 dist/404.html，Cloudflare Worker 对未知路径返回它并带 404 状态。
 // [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---

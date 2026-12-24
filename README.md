@@ -3,7 +3,7 @@
 George 的第一个 AI 项目。一个粘土风、中英双语、可以朗读的冷知识科普网站。
 每篇文章由 AI 助手 Codex 撰写，每一条都附出处。
 
-- 线上地址：https://tydkd.pages.dev
+- 线上地址：https://tydkd.raymanlim.us.ci
 - 代码仓库：https://github.com/raymanlim/things-you-probably-dont-know
 
 ## 加一篇新文章（3 步）
@@ -16,13 +16,16 @@ George 的第一个 AI 项目。一个粘土风、中英双语、可以朗读的
    ```
 
    终端出现「全部通过」就说明导入成功。想看效果再运行 `npm run dev`，打开 http://localhost:4321 。
-3. **发布**：提交并推送到 GitHub，Cloudflare Pages 会自动重新构建上线。
+3. **发布**：先发布到 Cloudflare，再把代码推送到 GitHub 备份。
 
    ```powershell
+   npm run deploy
    git add -A
    git commit -m "新文章：标题"
    git push
    ```
+
+   `npm run deploy` 会先构建网站，再上传到 Cloudflare Workers，几十秒后 https://tydkd.raymanlim.us.ci 就更新了。
 
 ## 栏目（category）可选值
 
@@ -44,7 +47,8 @@ George 的第一个 AI 项目。一个粘土风、中英双语、可以朗读的
 | `npm run check` | 只检查 |
 | `npm run dev` | 本地开发，改代码自动刷新 |
 | `npm run build` | 生成可发布的网站到 `dist/` |
-| `npm run preview` | 在本地预览 `dist/` |
+| `npm run deploy` | 构建并发布到 Cloudflare（线上网站更新） |
+| `npm run preview` | 构建后在本地用 Cloudflare 环境预览 |
 
 ## 文件夹地图
 
@@ -53,6 +57,7 @@ George 的第一个 AI 项目。一个粘土风、中英双语、可以朗读的
 - `public/` — 封面图和网站图标。
 - `reports/content-report.md` — 每次导入后生成的报告，告诉你收了哪些、跳过了哪些。
 - `site.config.json` — Obsidian 文件夹路径和网站名字。
+- `wrangler.jsonc` — Cloudflare 部署配置：项目名 `tydkd`、自定义域名 `tydkd.raymanlim.us.ci`、静态资源目录 `dist/`。
 
 ## 常见问题
 

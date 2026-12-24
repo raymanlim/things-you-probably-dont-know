@@ -11,7 +11,7 @@ members:
   components/Toc.astro: 文章目录，variant 为 mobile 时横向 chips，为 desktop 时右侧吸顶列表
   pages/index.astro: 首页，Hero 统计、最新一条大卡、栏目筛选条、文章网格、随机入口
   pages/notes/[slug].astro: 文章动态路由，标题区、封面灯箱、语言切换与朗读工具栏、阅读进度、上下篇、相关推荐
-  pages/about.astro: 关于页，网站自述、三位角色卡、出处承诺、加新文章三步
+  pages/about.astro: 关于页，网站自述、三位角色卡、出处承诺、加新文章三步（refresh → deploy → push）
   pages/404.astro: 404 页，提示语与回首页、随机一条按钮
   lib/notes.ts: 数据访问层，读取 notes.generated.json，导出类型 Note/Pair/Section/Source/Category 与查询、格式化函数
   lib/markdown.ts: 文本渲染层，导出 inlineMd（转义后还原粗体、斜体、链接、自动链接）与 plainText

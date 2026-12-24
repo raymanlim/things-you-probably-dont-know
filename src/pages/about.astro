@@ -62,7 +62,7 @@ const roles = [
         </div>
         <div class="clay-sm step-card">
           <span class="step-num" aria-hidden="true">3</span>
-          <div><strong>预览满意后推送到 GitHub</strong><p>Cloudflare Pages 会自动重新构建，几分钟后网站就更新了。</p></div>
+          <div><strong>运行 <code class="clay-code">npm run deploy</code> 并推送到 GitHub</strong><p>deploy 把新版本发布到 Cloudflare，push 把代码备份到 GitHub。</p></div>
         </div>
       </div>
     </section>
@@ -70,7 +70,7 @@ const roles = [
     <section class="clay about-card mt-8 mb-4">
       <h2>这个网站是怎么搭的 <small>How it is built</small></h2>
       <p>它是一个 <strong>Astro 静态网站</strong>：没有服务器，没有数据库，所有页面在发布前就生成好了。</p>
-      <p class="muted">代码备份在 GitHub，网站托管在 Cloudflare Pages。页面上的「朗读」按钮用的是浏览器自带的语音合成，不需要联网下载音频。</p>
+      <p class="muted">代码备份在 GitHub，网站托管在 Cloudflare Workers。页面上的「朗读」按钮用的是浏览器自带的语音合成，不需要联网下载音频。</p>
     </section>
   </div>
 </BaseLayout>
