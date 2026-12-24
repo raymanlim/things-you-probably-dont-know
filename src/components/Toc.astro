@@ -1,0 +1,26 @@
+---
+// [INPUT]: 依赖父组件传入的 toc 数组（id、zh、en）与 variant（mobile | desktop）
+// [OUTPUT]: 渲染文章目录：移动端横向滚动 chips，桌面端右侧吸顶列表；链接锚点指向 #sec-N
+// [POS]: src/components/ 的文章导航组件。文章页同时渲染两份，由 CSS 按屏幕宽度切换。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+interface Props {
+  toc: { id: string; zh: string; en: string }[];
+  variant: 'mobile' | 'desktop';
+}
+const { toc, variant } = Astro.props;
+---
+
+{toc.length > 0 && (
+  variant === 'mobile' ? (
+    <nav class="toc-mobile" aria-label="目录 Contents" data-toc>
+      {toc.map((t) => <a href={`#${t.id}`}>{t.zh}</a>)}
+    </nav>
+  ) : (
+    <nav class="clay-sm toc-desktop" aria-label="目录 Contents" data-toc>
+      <h3>目录 · CONTENTS</h3>
+      <ol>
+        {toc.map((t) => <li><a href={`#${t.id}`}>{t.zh}</a></li>)}
+      </ol>
+    </nav>
+  )
+)}

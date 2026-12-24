@@ -1,0 +1,19 @@
+---
+// [INPUT]: 依赖 BaseLayout
+// [OUTPUT]: 404 页：粘土风提示语与回首页 / 随机一条按钮
+// [POS]: src/pages/ 的错误页。Astro 构建时生成 dist/404.html，Cloudflare Pages 自动识别。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="找不到页面 · 你可能不知道的事">
+  <div class="container max-w-[640px] py-16 text-center">
+    <p class="hero-title !text-[clamp(4rem,18vw,7rem)]" aria-hidden="true">404</p>
+    <h1 class="mt-4 text-[clamp(1.5rem,4vw,2rem)] font-black">这条冷知识还没被写出来</h1>
+    <p class="mt-2 font-display text-[var(--ink-2)]">This fact hasn't been written yet.</p>
+    <div class="mt-8 flex flex-wrap justify-center gap-4">
+      <a class="clay-btn clay-btn--brand" href="/">回首页 <small>Home</small></a>
+      <button type="button" class="clay-btn clay-btn--ghost" data-random>随机一条 <small>Random</small></button>
+    </div>
+  </div>
+</BaseLayout>

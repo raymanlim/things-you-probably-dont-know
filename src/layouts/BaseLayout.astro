@@ -1,0 +1,69 @@
+---
+// [INPUT]: 依赖 src/styles/global.css、SiteHeader、SiteFooter、src/lib/notes.ts 的 getAllNotes
+// [OUTPUT]: 导出 BaseLayout：统一 <head>、顶栏、页脚、随机一条脚本与 slug 数据
+// [POS]: src/layouts/ 的唯一布局。所有页面通过它获得粘土风外壳与全局交互。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+import '../styles/global.css';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { getAllNotes } from '../lib/notes';
+
+interface Props {
+  title: string;
+  description?: string;
+  image?: string;
+  slug?: string;
+}
+const {
+  title,
+  description = '你可能不知道的事：Codex 每天早上写一条中英双语、有出处的冷知识。George 的第一个 AI 项目。',
+  image = '/covers/2026-12-23.webp',
+  slug = '',
+} = Astro.props;
+const site = Astro.site ?? new URL('https://tydkd.pages.dev');
+const ogImage = new URL(image, site).href;
+const slugs = getAllNotes().map((n) => n.slug);
+---
+
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#FFF3E4" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline>
+      try {
+        var m = localStorage.getItem('tydkd-lang');
+        if (m === 'zh' || m === 'en' || m === 'both') document.documentElement.dataset.lang = m;
+      } catch (e) {}
+    </script>
+  </head>
+  <body data-slug={slug}>
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:font-bold">跳到正文</a>
+    <SiteHeader />
+    <main id="main"><slot /></main>
+    <SiteFooter />
+    <script type="application/json" id="slug-data" set:html={JSON.stringify(slugs)}></script>
+    <script>
+      const el = document.getElementById('slug-data');
+      const slugs: string[] = el ? JSON.parse(el.textContent || '[]') : [];
+      const current = document.body.dataset.slug || '';
+      document.querySelectorAll<HTMLElement>('[data-random]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pool = slugs.filter((s) => s !== current);
+          const list = pool.length ? pool : slugs;
+          if (!list.length) return;
+          window.location.href = `/notes/${list[Math.floor(Math.random() * list.length)]}/`;
+        });
+      });
+    </script>
+  </body>
+</html>

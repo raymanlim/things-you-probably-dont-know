@@ -1,0 +1,29 @@
+---
+// [INPUT]: 依赖 src/lib/notes.ts 的 Note 类型、src/lib/markdown.ts 的 inlineMd
+// [OUTPUT]: 渲染「证据书架」来源卡片：有序出处列表；0 条出处时如实显示试跑稿提示
+// [POS]: src/components/ 的文章页尾组件。锚点 id="sources" 供文章头的出处药丸跳转。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+import type { Note } from '../lib/notes';
+import { inlineMd } from '../lib/markdown';
+
+interface Props {
+  note: Note;
+}
+const { note } = Astro.props;
+---
+
+<section class="sources-card" id="sources" aria-labelledby="sources-title">
+  <div class="sources-card__head">
+    <h2 id="sources-title">来源 · Sources</h2>
+    {note.sources.length > 0 && <span class="sources-card__sub">共 {note.sources.length} 条出处，点开可读原文</span>}
+  </div>
+  {note.sources.length > 0 ? (
+    <ol class="sources-list">
+      {note.sources.map((s) => (
+        <li set:html={inlineMd(s.label)} />
+      ))}
+    </ol>
+  ) : (
+    <p class="sources-empty">这是一篇试跑稿，暂未附出处。 <span class="font-display text-[13px] text-[var(--ink-2)]">This is a pilot piece without sources yet.</span></p>
+  )}
+</section>

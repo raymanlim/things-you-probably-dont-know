@@ -1,0 +1,35 @@
+---
+// [INPUT]: 无外部依赖；当前路径由 Astro.url.pathname 提供
+// [OUTPUT]: 渲染吸顶粘土胶囊顶栏：品牌、首页/关于导航、随机一条按钮
+// [POS]: src/components/ 的全局导航。BaseLayout 在所有页面顶部渲染它。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+const path = Astro.url.pathname;
+const isHome = path === '/' || path === '';
+const isAbout = path.startsWith('/about');
+---
+
+<header class="site-header">
+  <div class="container">
+    <div class="header-pill">
+      <a class="brand" href="/" aria-label="你可能不知道的事 · 首页">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+            <path d="M8.6 9.2a3.4 3.4 0 1 1 5.2 2.9c-1 .6-1.8 1.2-1.8 2.6" stroke="#C2410C" stroke-width="2.6" stroke-linecap="round"></path>
+            <circle cx="12" cy="18" r="1.6" fill="#C2410C"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>你可能不知道的事</strong>
+          <small>Things You Probably Don't Know</small>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="主导航">
+        <a class="nav-link nav-link--home" href="/" aria-current={isHome ? 'page' : undefined}>首页 <small>Home</small></a>
+        <a class="nav-link" href="/about/" aria-current={isAbout ? 'page' : undefined}>关于 <small>About</small></a>
+        <button type="button" class="clay-btn clay-btn--sm clay-btn--brand" data-random title="不知道看什么？交给运气">
+          随机一条 <small>Random</small>
+        </button>
+      </nav>
+    </div>
+  </div>
+</header>

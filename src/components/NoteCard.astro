@@ -1,0 +1,40 @@
+---
+// [INPUT]: 依赖 src/lib/notes.ts 的 Note 类型、getCategory、formatDate
+// [OUTPUT]: 渲染一张粘土风文章卡片（封面、栏目胶囊、日期、双语标题、阅读时长与出处数）
+// [POS]: src/components/ 的卡片组件。首页网格、相关推荐、上一篇/下一篇共用。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+import type { Note } from '../lib/notes';
+import { getCategory, formatDate } from '../lib/notes';
+
+interface Props {
+  note: Note;
+  eager?: boolean;
+}
+const { note, eager = false } = Astro.props;
+const cat = getCategory(note.category);
+---
+
+<a
+  class="note-card"
+  href={`/notes/${note.slug}/`}
+  data-category={note.category}
+  style={`--cat:${cat.main};--cat-soft:${cat.soft};--cat-dark:${cat.dark}`}
+>
+  <span class="note-card__rail" aria-hidden="true"></span>
+  <div class="note-card__cover">
+    <img src={note.cover.src} alt={note.cover.alt} loading={eager ? 'eager' : 'lazy'} decoding="async" width="1600" height="900" />
+  </div>
+  <div class="note-card__body">
+    <div class="note-card__meta">
+      <span class="cat-chip">{cat.zh}<i>{cat.en}</i></span>
+      <time datetime={note.date}>{formatDate(note.date)}</time>
+    </div>
+    <h3 class="note-card__title">{note.titleZh}</h3>
+    {note.titleEn && <p class="note-card__title-en">{note.titleEn}</p>}
+    <div class="note-card__foot">
+      <span>约 {note.readingMinutes} 分钟</span>
+      <span class="dot-sep" aria-hidden="true"></span>
+      <span>{note.sourceCount} 条出处</span>
+    </div>
+  </div>
+</a>

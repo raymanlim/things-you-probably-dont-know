@@ -1,0 +1,164 @@
+---
+// [INPUT]: 依赖 BaseLayout、NoteBody、SourceList、Toc、NoteCard、src/lib/notes.ts、src/lib/reader.ts
+// [OUTPUT]: 文章页：标题区、封面灯箱、语言切换与朗读工具栏、正文、来源书架、上下篇、相关推荐、阅读进度
+// [POS]: src/pages/notes/ 的动态路由。getStaticPaths 为每篇 Note 生成 /notes/<slug>/ 静态页。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NoteBody from '../../components/NoteBody.astro';
+import SourceList from '../../components/SourceList.astro';
+import Toc from '../../components/Toc.astro';
+import NoteCard from '../../components/NoteCard.astro';
+import { getAllNotes, getCategory, getRelated, getAdjacent, getExcerpt, formatDate } from '../../lib/notes';
+import type { Note } from '../../lib/notes';
+
+export function getStaticPaths() {
+  return getAllNotes().map((note) => ({ params: { slug: note.slug }, props: { note } }));
+}
+
+interface Props {
+  note: Note;
+}
+const { note } = Astro.props;
+const cat = getCategory(note.category);
+const related = getRelated(note, 3);
+const { prev, next } = getAdjacent(note);
+const hasEn = note.intro.some((p) => p.en) || note.sections.some((s) => s.pairs.some((p) => p.en)) || note.closing.some((p) => p.en);
+const toc = note.sections.map((s, i) => ({ id: `sec-${i}`, zh: s.headingZh, en: s.headingEn }));
+const vars = `--cat:${cat.main};--cat-soft:${cat.soft};--cat-dark:${cat.dark}`;
+---
+
+<BaseLayout title={`${note.titleZh} · 你可能不知道的事`} description={getExcerpt(note, 120)} image={note.cover.src} slug={note.slug}>
+  <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>
+  <div class="container article-grid" style={vars}>
+    <main class="article-main">
+      <a class="breadcrumb" href="/">← 全部文章 <span class="font-display font-medium">All Notes</span></a>
+
+      <header class="article-head">
+        <div class="article-meta">
+          <span class="cat-chip">{cat.zh}<i>{cat.en}</i></span>
+          <time datetime={note.date}>{formatDate(note.date)}</time>
+          <span class="dot-sep" aria-hidden="true"></span>
+          <span>约 {note.readingMinutes} 分钟</span>
+          <span class="dot-sep" aria-hidden="true"></span>
+          <a class="pill-sources" href="#sources">{note.sourceCount} 条出处 ↗</a>
+        </div>
+        <h1 class="article-title">{note.titleZh}</h1>
+        {note.titleEn && <p class="article-title-en" lang="en">{note.titleEn}</p>}
+      </header>
+
+      <div class="cover-frame">
+        <button type="button" class="cover-btn" id="cover-btn" aria-label="放大封面图 · Enlarge cover">
+          <img src={note.cover.src} alt={note.cover.alt} width="1600" height="900" />
+        </button>
+        <p class="placard">{note.cover.alt}</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="阅读工具 Reading tools">
+        <div class="seg" id="lang-seg" role="group" aria-label="语言切换 Language">
+          <button type="button" data-lang-btn="zh" aria-pressed="true">中文</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" disabled={!hasEn}>English</button>
+          <button type="button" data-lang-btn="both" aria-pressed="false" disabled={!hasEn}>双语对照</button>
+        </div>
+        <div class="tts-group">
+          <button type="button" class="clay-btn" id="tts-play" data-state="idle" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+              <path d="M4 9.5v5h3.5L12 18V6L7.5 9.5H4Z" fill="currentColor"></path>
+              <path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+            <span data-label>朗读 Listen</span>
+          </button>
+          <button type="button" class="clay-btn clay-btn--ghost" id="tts-stop" hidden>停止 Stop</button>
+        </div>
+      </div>
+
+      <Toc toc={toc} variant="mobile" />
+      <NoteBody note={note} />
+      <SourceList note={note} />
+
+      {(prev || next) && (
+        <nav class="mt-10 grid gap-4 sm:grid-cols-2" aria-label="上一篇与下一篇">
+          {prev ? <NoteCard note={prev} /> : <span class="hidden sm:block"></span>}
+          {next && <NoteCard note={next} />}
+        </nav>
+      )}
+
+      {related.length > 0 && (
+        <section class="mt-12" aria-labelledby="related-title">
+          <h2 id="related-title" class="text-[clamp(1.3rem,3vw,1.7rem)] font-black">你可能还想知道 <small class="font-display text-sm font-medium text-[var(--ink-2)]">You might also like</small></h2>
+          <div class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {related.map((n) => <NoteCard note={n} />)}
+          </div>
+        </section>
+      )}
+    </main>
+
+    <aside class="article-side">
+      <Toc toc={toc} variant="desktop" />
+    </aside>
+  </div>
+
+  <dialog id="lightbox" class="lightbox" aria-label="封面大图 Cover image">
+    <div class="lightbox__inner">
+      <button type="button" class="lightbox__close" id="lightbox-close" aria-label="关闭 Close">×</button>
+      <img src={note.cover.src} alt={note.cover.alt} />
+      <p class="lightbox__cap">{note.cover.alt}</p>
+    </div>
+  </dialog>
+</BaseLayout>
+
+<script>
+  import { initReader } from '../../lib/reader';
+
+  const html = document.documentElement;
+  const seg = document.getElementById('lang-seg');
+  const reader = initReader();
+
+  function setLang(mode: string, persist: boolean) {
+    if (mode !== 'zh' && mode !== 'en' && mode !== 'both') mode = 'zh';
+    const target = seg?.querySelector<HTMLButtonElement>(`[data-lang-btn="${mode}"]`);
+    if (target?.disabled) mode = 'zh';
+    html.dataset.lang = mode;
+    seg?.querySelectorAll<HTMLButtonElement>('[data-lang-btn]').forEach((b) => {
+      b.setAttribute('aria-pressed', String(b.dataset.langBtn === mode));
+    });
+    if (persist) {
+      try { localStorage.setItem('tydkd-lang', mode); } catch { /* 隐私模式忽略 */ }
+    }
+    reader.stop();
+  }
+  seg?.querySelectorAll<HTMLButtonElement>('[data-lang-btn]').forEach((b) => {
+    b.addEventListener('click', () => setLang(b.dataset.langBtn || 'zh', true));
+  });
+  setLang(html.dataset.lang || 'zh', false);
+
+  // 阅读进度条 + 目录高亮
+  const bar = document.getElementById('progress-bar');
+  const main = document.querySelector<HTMLElement>('.article-main');
+  const headings = Array.from(document.querySelectorAll<HTMLElement>('#note-body h2[id]'));
+  const tocLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-toc] a'));
+  function onScroll() {
+    if (bar && main) {
+      const rect = main.getBoundingClientRect();
+      const total = Math.max(1, rect.height - window.innerHeight);
+      const done = Math.min(1, Math.max(0, -rect.top / total));
+      bar.style.transform = `scaleX(${done})`;
+    }
+    let active = '';
+    for (const h of headings) {
+      if (h.getBoundingClientRect().top <= 200) active = h.id;
+    }
+    for (const a of tocLinks) a.classList.toggle('is-active', a.getAttribute('href') === `#${active}`);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // 封面灯箱
+  const dlg = document.getElementById('lightbox') as HTMLDialogElement | null;
+  const coverBtn = document.getElementById('cover-btn');
+  const closeBtn = document.getElementById('lightbox-close');
+  if (dlg && coverBtn) {
+    coverBtn.addEventListener('click', () => dlg.showModal());
+    closeBtn?.addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  }
+</script>

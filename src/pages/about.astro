@@ -1,0 +1,76 @@
+---
+// [INPUT]: 依赖 BaseLayout 与 src/lib/notes.ts 的 getStats
+// [OUTPUT]: 关于页：网站自述、三位角色卡、出处承诺、诚实的边界、加新文章三步、技术说明
+// [POS]: src/pages/ 的静态说明页。面向访客与 12 岁的站长 George。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getStats } from '../lib/notes';
+
+const stats = getStats();
+const roles = [
+  { badge: 'C', name: 'Codex 写', en: 'writes', color: '#2F5BC4', text: 'AI 助手 Codex 每天早上写一条中英双语的冷知识，并附上论文和报道出处。' },
+  { badge: 'G', name: 'George 管', en: 'runs the site', color: '#C93B2E', text: '我负责把新文章导进网站、检查、发布。这是我维护的第一个网站。' },
+  { badge: 'AI', name: 'AI 修', en: 'fixes the code', color: '#6A48C9', text: '网站本身由 AI 编程助手搭建和维修。我不读代码，我用自然语言提要求。' },
+];
+---
+
+<BaseLayout title="关于 · 你可能不知道的事" description="关于《你可能不知道的事》：Codex 写、George 管、AI 修。每一条冷知识都有出处。">
+  <div class="container max-w-[860px]">
+    <div class="page-title">
+      <h1>关于这个网站</h1>
+      <p>About This Site</p>
+    </div>
+
+    <section class="clay about-card mt-8">
+      <p>你好，这里是 <strong>George 的第一个 AI 项目</strong>。</p>
+      <p>每天早上，AI 助手 Codex 会写一条有出处的冷知识，我负责把它放进这个网站。</p>
+      <p>这里没有广告，没有弹窗，只有 {stats.count} 条（以后会更多）值得你抬头想一想的事。</p>
+    </section>
+
+    <section class="mt-8 grid gap-5 sm:grid-cols-3" aria-label="三个角色">
+      {roles.map((r) => (
+        <div class="clay-sm role-card" style={`--cat-dark:${r.color}`}>
+          <span class="role-badge" aria-hidden="true">{r.badge}</span>
+          <strong>{r.name} <small class="font-display text-[12px] font-medium text-[var(--ink-2)]">· {r.en}</small></strong>
+          <p>{r.text}</p>
+        </div>
+      ))}
+    </section>
+
+    <section class="clay about-card mt-8">
+      <h2>为什么每条都有出处 <small>Why every note has sources</small></h2>
+      <p>“科学家发现”不是一句口号。每条冷知识背后都列着论文或报道，你可以点进去看原文，也可以自己判断它可不可信。</p>
+      <p class="muted">全站现在共有 <strong>{stats.sources} 条出处</strong>，每篇文章的末尾都能看到「来源 · Sources」书架。</p>
+    </section>
+
+    <section class="clay about-card mt-8">
+      <h2>诚实的边界 <small>The honest caveat</small></h2>
+      <p>你会在文章里经常看到作者说“这只是模型估算”“样本很小”“不能说明因果”。这不是缺点，这是科学本来的样子。</p>
+      <p class="muted">知道一个知识从哪里来、到哪里为止，比记住一个惊人的数字更重要。</p>
+    </section>
+
+    <section class="mt-10" aria-labelledby="how-title">
+      <h2 id="how-title" class="px-1 text-[clamp(1.4rem,3.4vw,1.8rem)] font-black">怎么加一条新文章 <small class="font-display text-sm font-medium text-[var(--ink-2)]">How a new note gets published</small></h2>
+      <div class="mt-4 grid gap-4">
+        <div class="clay-sm step-card">
+          <span class="step-num" aria-hidden="true">1</span>
+          <div><strong>Codex 把新文章写进 Obsidian</strong><p>每天早上 6 点 10 分，新的一篇会出现在内容源文件夹里。</p></div>
+        </div>
+        <div class="clay-sm step-card">
+          <span class="step-num" aria-hidden="true">2</span>
+          <div><strong>在网站目录运行 <code class="clay-code">npm run refresh</code></strong><p>导入脚本会收进新的 Codex 文章、压缩封面图，并检查格式对不对。</p></div>
+        </div>
+        <div class="clay-sm step-card">
+          <span class="step-num" aria-hidden="true">3</span>
+          <div><strong>预览满意后推送到 GitHub</strong><p>Cloudflare Pages 会自动重新构建，几分钟后网站就更新了。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="clay about-card mt-8 mb-4">
+      <h2>这个网站是怎么搭的 <small>How it is built</small></h2>
+      <p>它是一个 <strong>Astro 静态网站</strong>：没有服务器，没有数据库，所有页面在发布前就生成好了。</p>
+      <p class="muted">代码备份在 GitHub，网站托管在 Cloudflare Pages。页面上的「朗读」按钮用的是浏览器自带的语音合成，不需要联网下载音频。</p>
+    </section>
+  </div>
+</BaseLayout>

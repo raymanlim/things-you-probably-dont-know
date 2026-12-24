@@ -1,0 +1,29 @@
+{
+  "name": "things-you-probably-dont-know",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "你可能不知道的事 · Things You Probably Don't Know — George 的第一个 AI 项目",
+  "scripts": {
+    "import": "node scripts/import-codex.mjs",
+    "check": "node scripts/check-content.mjs",
+    "refresh": "npm run import && npm run check",
+    "dev": "node scripts/run-astro.mjs dev",
+    "build": "node scripts/run-astro.mjs build",
+    "preview": "node scripts/run-astro.mjs preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/fredoka": "^5.2.5",
+    "@fontsource-variable/noto-sans-sc": "^5.2.5",
+    "@tailwindcss/vite": "^4.1.0",
+    "astro": "^5.13.0",
+    "tailwindcss": "^4.1.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

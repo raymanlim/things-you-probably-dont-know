@@ -1,0 +1,64 @@
+---
+// [INPUT]: 依赖 src/lib/notes.ts 的 Note 类型、src/lib/markdown.ts 的 inlineMd/plainText
+// [OUTPUT]: 渲染文章正文：导语、双语小节（含 pilot 有序列表）、结语卡片；每段带 data-tts 供朗读模块读取
+// [POS]: src/components/ 的正文渲染器。中英段落全部输出到 DOM，由 html[data-lang] 的 CSS 控制显示哪一侧。
+// [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+import type { Note } from '../lib/notes';
+import { inlineMd, plainText } from '../lib/markdown';
+
+interface Props {
+  note: Note;
+}
+const { note } = Astro.props;
+---
+
+<div class="note-body" id="note-body">
+  {note.intro.length > 0 && (
+    <div class="lead">
+      {note.intro.map((p) => (
+        <>
+          {p.zh && <p class="tts-zh" data-tts data-tts-lang="zh" data-tts-text={plainText(p.zh)} set:html={inlineMd(p.zh)} />}
+          {p.en && <p class="tts-en" data-tts data-tts-lang="en" data-tts-text={plainText(p.en)} set:html={inlineMd(p.en)} />}
+        </>
+      ))}
+    </div>
+  )}
+
+  {note.sections.map((s, i) => (
+    <section aria-labelledby={`sec-${i}`}>
+      <h2 id={`sec-${i}`}>
+        <span class="h-zh">{s.headingZh}</span>
+        {s.headingEn && <Fragment><span class="h-sep"> / </span><span class="h-en">{s.headingEn}</span></Fragment>}
+      </h2>
+      {s.ordered ? (
+        <ol class="points">
+          {s.pairs.map((p) => (
+            <li>
+              {p.zh && <p class="tts-zh" data-tts data-tts-lang="zh" data-tts-text={plainText(p.zh)} set:html={inlineMd(p.zh)} />}
+              {p.en && <p class="tts-en" data-tts data-tts-lang="en" data-tts-text={plainText(p.en)} set:html={inlineMd(p.en)} />}
+            </li>
+          ))}
+        </ol>
+      ) : (
+        s.pairs.map((p) => (
+          <>
+            {p.zh && <p class="tts-zh" data-tts data-tts-lang="zh" data-tts-text={plainText(p.zh)} set:html={inlineMd(p.zh)} />}
+            {p.en && <p class="tts-en" data-tts data-tts-lang="en" data-tts-text={plainText(p.en)} set:html={inlineMd(p.en)} />}
+          </>
+        ))
+      )}
+    </section>
+  ))}
+
+  {note.closing.length > 0 && (
+    <aside class="closing-card">
+      <h2>结语 · CLOSING NOTE</h2>
+      {note.closing.map((p) => (
+        <>
+          {p.zh && <p class="tts-zh" data-tts data-tts-lang="zh" data-tts-text={plainText(p.zh)} set:html={inlineMd(p.zh)} />}
+          {p.en && <p class="tts-en" data-tts data-tts-lang="en" data-tts-text={plainText(p.en)} set:html={inlineMd(p.en)} />}
+        </>
+      ))}
+    </aside>
+  )}
+</div>
