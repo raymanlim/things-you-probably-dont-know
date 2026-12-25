@@ -83,5 +83,11 @@
     "titleZh": "照片里的你，为什么总比镜子里难看",
     "titleEn": "Why You Look Worse in Photos Than in the Mirror",
     "tags": ["镜子", "曝光效应", "自我认知"]
+  },
+  "2026-12-25": {
+    "category": "space-physics",
+    "titleZh": "雪为什么是白的，冰却是透明的",
+    "titleEn": "Why Snow Is White While Ice Is Clear",
+    "tags": ["雪", "冰", "光散射"]
   }
 }

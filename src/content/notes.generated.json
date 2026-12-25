@@ -1,5 +1,109 @@
 [
   {
+    "slug": "2026-12-25",
+    "date": "2026-12-25",
+    "titleZh": "雪为什么是白的，冰却是透明的",
+    "titleEn": "Why Snow Is White While Ice Is Clear",
+    "category": "space-physics",
+    "tags": [
+      "雪",
+      "冰",
+      "光散射"
+    ],
+    "cover": {
+      "src": "/covers/2026-12-25.webp",
+      "alt": "雪为什么是白的冰却透明：冰晶空气界面的多次散射与雪的反照率"
+    },
+    "readingMinutes": 4,
+    "sourceCount": 3,
+    "intro": [],
+    "sections": [
+      {
+        "headingZh": "一块冰和一堆冰晶，差在边界",
+        "headingEn": "A Block of Ice and a Pile of Grains Differ at the Boundaries",
+        "pairs": [
+          {
+            "zh": "把一块透明冰块敲碎，它不会保持透明，而会变成一撮看起来发白的碎冰。材料没有变，还是水结成的冰；变的是光要穿过的边界数量。整块冰内部相对连续，光大多沿直线穿过去；碎冰里却塞满了冰晶和空气之间的小界面。",
+            "en": "Break a clear ice cube and it does not stay clear. It becomes a small heap of whitish fragments. The material has not changed—it is still frozen water—but the number of boundaries the light must cross has changed. Light passes through a relatively continuous block of ice with little deviation; crushed ice is packed with tiny ice–air interfaces."
+          },
+          {
+            "zh": "冰的折射率在可见光下约为 1.31，空气约为 1.00。单个界面的反射并不强，但雪不是一层界面，而是无数层：光进入雪层后，会被冰晶反复折射、反射和散射，方向很快被打乱，最后又从表面向四面八方出来。",
+            "en": "The refractive index of ice is about 1.31 in visible light; air is about 1.00. A single interface does not reflect much, but snow is not one interface. It is countless interfaces. Once light enters a snowpack, ice grains repeatedly refract, reflect, and scatter it, quickly randomizing its direction until much of it exits the surface in many directions."
+          }
+        ]
+      },
+      {
+        "headingZh": "白色不是颜料，而是被送回来的可见光",
+        "headingEn": "White Is Not a Pigment but Visible Light Sent Back",
+        "pairs": [
+          {
+            "zh": "雪没有白色色素。雪粒的尺寸通常比可见光波长大的多，可见光中不同颜色的散射效率又比较接近，所以蓝光、绿光和红光不会像在晴空里那样被明显分开。经过多次散射，各种可见波长一起返回眼睛，我们便把它看成白色。",
+            "en": "Snow contains no white pigment. Snow grains are generally much larger than visible wavelengths, and the scattering efficiency of ice is fairly similar across visible colors. Blue, green, and red light are therefore not separated as strongly as they are in a clear sky. After many scattering events, visible wavelengths return to the eye together, and we perceive white."
+          },
+          {
+            "zh": "这也解释了为什么雪在阴影里会偏蓝。阴影中的雪主要靠周围天空的蓝光照明，而人眼又会根据环境光做颜色校正；并不是雪本身突然变成了蓝色。真正由冰本身造成的蓝色，通常要等光在厚而少气泡的冰里走过很长一段路才会明显。",
+            "en": "This also explains why snow in shadow can look blue. Snow there is lit mainly by blue skylight, and the eye adapts to the ambient illumination. The snow itself has not suddenly turned blue. Blue caused by ice itself usually becomes obvious only when light travels a long path through thick ice with few air bubbles."
+          }
+        ]
+      },
+      {
+        "headingZh": "雪会变老，也会变暗",
+        "headingEn": "Snow Ages and Its Brightness Drops",
+        "pairs": [
+          {
+            "zh": "刚落下的新雪结构松散，细小的冰晶之间充满空气，界面多，反照率很高。洁净而厚的新雪，可见光反照率常常在 0.8 到 0.9 以上，也就是说照到表面的大部分可见光会被反射回去。",
+            "en": "Fresh snow is loose and porous. Its small ice grains are separated by air, so there are many interfaces and the albedo is high. Clean, thick fresh snow often has a visible-light albedo above roughly 0.8 to 0.9, meaning most visible light reaching the surface is reflected back."
+          },
+          {
+            "zh": "雪停之后，雪层并没有静止。温度梯度会推动水汽在雪粒之间迁移，小晶粒逐渐消失，大晶粒越长越粗，空气孔隙减少，单位厚度里的散射界面也随之减少。雪变老、变粗、变脏以后，反照率通常会下降。Warren 1982 年对雪的光学性质做过系统综述，后来的综述也反复强调：雪的反射率不是常数，而是随粒径、杂质、太阳高度和观测角度变化。",
+            "en": "After snowfall ends, the snowpack does not sit still. Temperature gradients move water vapor between grains; small grains shrink, large grains coarsen, air spaces decrease, and the number of scattering interfaces per unit thickness falls. Older, coarser, dirtier snow generally has a lower albedo. Warren's 1982 review of snow optics made this systematic, and later reviews stress the same point: snow reflectance is not a constant. It depends on grain size, impurities, solar elevation, and viewing angle."
+          }
+        ]
+      },
+      {
+        "headingZh": "透明冰也会发白，白雪也会变蓝",
+        "headingEn": "Clear Ice Can Turn Cloudy, and Snow Can Look Blue",
+        "pairs": [
+          {
+            "zh": "冰箱里冻出的冰块常有一个白色核心，不一定是水不干净，而是快速冻结时把空气和溶解气体困在了冰里。那些小气泡就像缩小版的雪粒，把光散射开。想让冰更透明，关键不是追求某种神秘水质，而是让结冰更慢、更有方向，并尽量让气泡逸出。",
+            "en": "Ice cubes from a freezer often have a cloudy white core. The water need not be dirty; rapid freezing can trap air and dissolved gases inside the ice. Those tiny bubbles act like miniature snow grains and scatter light. To make clearer ice, the practical goal is not a mysterious kind of water but slower, more directional freezing that gives bubbles a chance to escape."
+          },
+          {
+            "zh": "厚而少气泡的冰川冰则可能呈蓝色。光在长距离穿过冰时，红光比蓝光更容易被微弱吸收，剩下更多蓝光到达眼睛。薄冰块通常看不出这种蓝，因为光程太短；而含有大量气泡的冰又会优先表现为白色。透明、白色和蓝色之间，并没有三条互不相干的规则，差别主要在光走了多远、遇到了多少界面。",
+            "en": "Thick glacier ice with few bubbles can look blue. Over a long path through ice, red light is absorbed slightly more strongly than blue, leaving more blue light to reach the eye. A thin ice cube usually does not show this blue because the path is too short; ice full of bubbles instead looks white. Clear, white, and blue are not three unrelated rules. The difference lies mainly in how far the light travels and how many interfaces it meets."
+          }
+        ]
+      },
+      {
+        "headingZh": "诚实的边界与一个实用提醒",
+        "headingEn": "Honest Limits and One Practical Reminder",
+        "pairs": [
+          {
+            "zh": "这些光学解释有明确边界。实验室里的冰晶和积雪样本可以精确控制粒径与气泡，自然雪却会同时受到风吹、融化再冻结、沙尘、黑碳、藻类和云层的影响。红雪、灰雪并不神秘，前者常与雪藻有关，后者常与吸光颗粒有关；它们都说明“雪是白的”只是对洁净积雪的常见描述，不是对所有雪地的保证。",
+            "en": "These optical explanations have clear limits. Laboratory ice grains and snow samples allow precise control of grain size and bubbles, while natural snow is also shaped by wind, melt–refreeze cycles, dust, black carbon, algae, and clouds. Red or gray snow is not mysterious: red snow is often associated with snow algae, and gray snow with light-absorbing particles. Both show that “snow is white” is a common description of clean snow, not a guarantee for every snowpack."
+          },
+          {
+            "zh": "实用提醒只有一句：别用颜色判断冰面能不能走。透明冰可能很薄，白雪下面也可能藏着薄冰或融水。雪的白与冰的透明是光学问题，不是承重测试；冬季上冰面，仍应以当地冰情通报和厚度检测为准。",
+            "en": "The practical reminder is simple: do not use color to judge whether ice is safe to walk on. Clear ice can be thin, and snow can hide thin ice or meltwater. The whiteness of snow and the clarity of ice are optical questions, not load-bearing tests. In winter, follow local ice reports and measured thickness rather than appearance."
+          }
+        ]
+      }
+    ],
+    "closing": [],
+    "sources": [
+      {
+        "label": "Warren, S. G. (1982). Optical properties of snow. *Reviews of Geophysics*, 20(1), 67–89. DOI: 10.1029/RG020i001p00067."
+      },
+      {
+        "label": "Warren, S. G. (2019). Optical properties of ice and snow. *Philosophical Transactions of the Royal Society A*, 377(2146), 20180161. DOI: 10.1098/rsta.2018.0161."
+      },
+      {
+        "label": "Bohren, C. F., & Clothiaux, E. E. (2006). *Fundamentals of Atmospheric Radiation*. Wiley."
+      }
+    ],
+    "layout": "standard"
+  },
+  {
     "slug": "2026-12-24",
     "date": "2026-12-24",
     "titleZh": "照片里的你，为什么总比镜子里难看",
