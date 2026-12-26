@@ -1,5 +1,105 @@
 [
   {
+    "slug": "2026-12-26",
+    "date": "2026-12-26",
+    "titleZh": "冬天的静电，为什么总在你开门时偷袭",
+    "titleEn": "Why Winter Static Always Gets You at the Door",
+    "category": "space-physics",
+    "tags": [
+      "静电",
+      "摩擦起电",
+      "干燥空气"
+    ],
+    "cover": {
+      "src": "/covers/2026-12-26.webp",
+      "alt": "冬天静电为什么特别多：摩擦起电、干燥空气与门把手放电"
+    },
+    "readingMinutes": 4,
+    "sourceCount": 3,
+    "intro": [],
+    "sections": [
+      {
+        "headingZh": "那一下电击，不是空气在电你",
+        "headingEn": "The Shock Is Not Coming From the Air",
+        "pairs": [
+          {
+            "zh": "冬天最容易发生静电的场景，往往很普通：脱毛衣、坐沙发、走地毯，然后伸手去碰门把手。手指和金属之间“啪”地一下，甚至能看到细小的火花。那一瞬间，电荷并不是凭空从空气里生出来的；它早就在你身上，只是等一个导体来把它放掉。",
+            "en": "The most familiar winter static shocks are mundane: pulling off a sweater, sitting on a sofa, walking across a carpet, then reaching for a door handle. There is a tiny “pop” between your finger and the metal, sometimes even a small spark. The charge did not appear out of thin air at that moment. It was already on you, waiting for a conductor to release it."
+          },
+          {
+            "zh": "摩擦起电更准确的名字是“接触起电”：两种材料接触、再分开时，电子会在界面之间转移，让一方带正电、另一方带负电。你在地毯上走几步，鞋底和地毯不断接触、分离，身体就慢慢积累起电荷。门把手是金属，电荷一下子找到通路，于是你感觉到了放电。",
+            "en": "What we call “friction electricity” is more precisely contact electrification: when two materials touch and separate, electrons can transfer across the interface, leaving one side positive and the other negative. A few steps across a carpet mean repeated contact and separation between your soles and the fibers, so your body gradually accumulates charge. A metal door handle is a ready conductor; the charge suddenly finds a path, and you feel the discharge."
+          }
+        ]
+      },
+      {
+        "headingZh": "冬天只是把“漏电”变慢了",
+        "headingEn": "Winter Slows the Leak",
+        "pairs": [
+          {
+            "zh": "真正让冬天静电变多的，通常不是“冷”本身，而是空气变干。空气温度越低，能容纳的水汽越少；室内一开暖气，相对湿度还会进一步下降。很多材料表面本来会吸附一层极薄的水膜，这层水膜能让电荷慢慢散走。空气干燥时，水膜变薄，电荷就更愿意留在你身上。",
+            "en": "What usually makes winter static worse is not cold itself, but dry air. Cold air holds less moisture, and indoor heating lowers relative humidity even further. Many surfaces normally carry an extremely thin film of water that helps charge leak away slowly. When the air is dry, that film becomes thinner and charge stays on your body longer."
+          },
+          {
+            "zh": "所以静电不是冬天才有，而是冬天更容易被看见、被感觉到。夏天同样会发生接触起电，只是湿度高的时候，电荷更容易沿着表面和空气散掉，你还没来得及被电，它已经溜走了。",
+            "en": "So static electricity is not unique to winter. Winter just makes it more visible and more noticeable. Contact electrification happens in summer too, but higher humidity helps charge dissipate along surfaces and through the air before you get a chance to feel the shock."
+          }
+        ]
+      },
+      {
+        "headingZh": "毛衣、头发和门把手，为什么都爱参与",
+        "headingEn": "Why Sweaters, Hair, and Door Handles Join In",
+        "pairs": [
+          {
+            "zh": "不同材料“抢电子”的倾向不一样，这常被画成一张“摩擦电序列”。合成纤维、橡胶鞋底、某些塑料和羊毛，在这张表上处在不同的位置；当它们接触再分开时，谁更容易失去电子、谁更容易得到电子，就会决定电荷的方向。现实中的表面化学、粗糙度、接触面积和湿度都会影响结果，所以这张表更像经验地图，不是绝对定律。",
+            "en": "Different materials have different tendencies to gain or lose electrons, often summarized in a triboelectric series. Synthetic fibers, rubber soles, some plastics, and wool sit at different positions on that map. When they touch and separate, which material tends to lose electrons and which tends to gain them helps determine the direction of charge transfer. In real materials, surface chemistry, roughness, contact area, and humidity all matter, so the series is an empirical guide rather than an absolute law."
+          },
+          {
+            "zh": "头发也是受害者。带同种电荷的发丝会互相排斥，于是炸开、贴墙、贴梳子。脱毛衣时的“噼啪”声，则是纤维之间快速分离、局部放电的结果。门把手之所以特别容易“咬人”，是因为金属导电性好，电荷可以在很小的接触面积上迅速释放。",
+            "en": "Hair gets caught in the same story. Strands carrying the same kind of charge repel one another, so they stand up, cling to walls, or stick to a comb. The crackle when you pull off a sweater comes from fibers separating quickly and discharging locally. Door handles are especially good at “biting” because metals conduct well, allowing charge to release through a very small contact area."
+          }
+        ]
+      },
+      {
+        "headingZh": "诚实的边界",
+        "headingEn": "The Honest Caveat",
+        "pairs": [
+          {
+            "zh": "接触起电并不是一个已经被完全解释清楚的物理过程。尤其是绝缘材料，电子到底如何转移、表面吸附的水和污染物起多大作用，科学界仍有争论。不同实验条件下，同一种材料甚至可能带不同符号的电荷。所以“毛衣一定带正电”这种说法并不可靠；更稳妥的理解是：接触、分离、湿度、材料表面状态共同决定了你身上最终剩下多少电荷。",
+            "en": "Contact electrification is not a fully settled physical process. For insulating materials in particular, how electrons actually move and how much surface water and contaminants contribute are still debated. Under different experimental conditions, the same material can even acquire different signs of charge. So “a sweater is always positive” is not a reliable statement. A safer picture is that contact, separation, humidity, and surface conditions together determine how much charge remains on you."
+          },
+          {
+            "zh": "另一个常见误解是“静电很危险”。日常衣物和门把手产生的静电通常能量很小，感觉强烈但一般不会造成严重伤害；不过在易燃气体、粉尘环境或精密电子设备附近，静电放电仍然需要认真对待。",
+            "en": "Another common misunderstanding is that static electricity is inherently dangerous. Everyday shocks from clothing and door handles usually involve very little energy: they feel sharp but are generally not seriously harmful. Near flammable gases, dust, or sensitive electronics, however, electrostatic discharge still deserves serious attention."
+          }
+        ]
+      },
+      {
+        "headingZh": "实用建议",
+        "headingEn": "Practical takeaway",
+        "pairs": [
+          {
+            "zh": "想让冬天少被电，最有效的办法不是“多穿一件”，而是让电荷有地方慢慢走：室内适当加湿，保持皮肤和衣物不过分干燥，少穿容易起电的化纤叠化纤搭配。开门前可以先用手掌摸一下金属门框，或用钥匙尖先碰金属，把放电集中在你不太敏感的地方。脱毛衣时放慢动作，也能少一点“噼啪”。",
+            "en": "The most effective way to reduce winter shocks is not simply to wear another layer, but to give charge a slower path out: keep indoor air reasonably humid, avoid overly dry skin and clothing, and wear fewer synthetic-on-synthetic combinations. Before opening a door, touch the metal frame with your palm or use the tip of a key to make contact first, concentrating the discharge somewhere less sensitive. Pulling a sweater off more slowly can also reduce the crackle."
+          }
+        ]
+      }
+    ],
+    "closing": [],
+    "sources": [
+      {
+        "label": "Lacks, D. J., & Sankar, R. M. (2011). Contact electrification of insulating materials. *Journal of Physics D: Applied Physics*, 44(45), 453001."
+      },
+      {
+        "label": "Diaz, A. F., & Felix-Navarro, R. M. (2004). A semi-quantitative tribo-electric series for polymeric materials: the influence of chemical structure and properties. *Journal of Electrostatics*, 62(4), 277–290."
+      },
+      {
+        "label": "Harper, W. R. (1967). Contact electrification. *Contemporary Physics*, 8(3), 209–220."
+      }
+    ],
+    "layout": "standard"
+  },
+  {
     "slug": "2026-12-25",
     "date": "2026-12-25",
     "titleZh": "雪为什么是白的，冰却是透明的",

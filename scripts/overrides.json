@@ -3,91 +3,161 @@
     "category": "body-senses",
     "titleZh": "睡眠时大脑在“洗澡”",
     "titleEn": "Your Brain Takes a Shower While You Sleep",
-    "tags": ["睡眠", "脑科学", "类淋巴系统"]
+    "tags": [
+      "睡眠",
+      "脑科学",
+      "类淋巴系统"
+    ]
   },
   "2026-12-03": {
     "category": "space-physics",
     "titleZh": "月亮在地平线附近看起来更大，其实不是它变大了",
     "titleEn": "The Moon Looks Bigger Near the Horizon",
-    "tags": ["月亮", "视错觉", "天文"]
+    "tags": [
+      "月亮",
+      "视错觉",
+      "天文"
+    ]
   },
   "2026-12-05": {
     "category": "math-chance",
     "titleZh": "洗牌并没有你以为的那么随机",
     "titleEn": "Shuffling Is Less Random Than You Think",
-    "tags": ["洗牌", "概率", "随机性"],
+    "tags": [
+      "洗牌",
+      "概率",
+      "随机性"
+    ],
     "cover": "CODEX-洗牌随机性.svg"
   },
   "2026-12-07": {
     "category": "space-physics",
     "titleZh": "头顶的时间比脚底更快",
     "titleEn": "Time Runs Faster at Your Head",
-    "tags": ["相对论", "原子钟", "GPS"]
+    "tags": [
+      "相对论",
+      "原子钟",
+      "GPS"
+    ]
   },
   "2026-12-08": {
     "category": "mind-psych",
     "titleZh": "安慰剂也能让症状变糟",
     "titleEn": "A Placebo Can Make Symptoms Worse",
-    "tags": ["安慰剂", "反安慰剂", "临床试验"]
+    "tags": [
+      "安慰剂",
+      "反安慰剂",
+      "临床试验"
+    ]
   },
   "2026-12-11": {
     "category": "life-science",
     "titleZh": "土壤里的微生物暗物质",
     "titleEn": "The Microbial Dark Matter in Soil",
-    "tags": ["土壤", "微生物", "抗生素"]
+    "tags": [
+      "土壤",
+      "微生物",
+      "抗生素"
+    ]
   },
   "2026-12-12": {
     "category": "body-senses",
     "titleZh": "辣不是味道，是身体收到的一场假火警",
     "titleEn": "Spicy Is Not a Taste — It's a False Fire Alarm",
-    "tags": ["辣椒素", "痛觉", "TRPV1"]
+    "tags": [
+      "辣椒素",
+      "痛觉",
+      "TRPV1"
+    ]
   },
   "2026-12-14": {
     "category": "chem-materials",
     "titleZh": "罗马混凝土裂缝自愈",
     "titleEn": "Roman Concrete Heals Its Own Cracks",
-    "tags": ["罗马混凝土", "自愈", "材料"]
+    "tags": [
+      "罗马混凝土",
+      "自愈",
+      "材料"
+    ]
   },
   "2026-12-15": {
     "category": "chem-materials",
     "titleZh": "旧书的气味是纸张在慢慢分解",
     "titleEn": "The Smell of Old Books Is Paper Slowly Breaking Down",
-    "tags": ["旧书", "木质素", "香草醛"]
+    "tags": [
+      "旧书",
+      "木质素",
+      "香草醛"
+    ]
   },
   "2026-12-16": {
     "category": "mind-psych",
     "titleZh": "那颗棉花糖没那么神",
     "titleEn": "That Marshmallow Was Never That Magic",
-    "tags": ["棉花糖实验", "延迟满足", "心理学"]
+    "tags": [
+      "棉花糖实验",
+      "延迟满足",
+      "心理学"
+    ]
   },
   "2026-12-18": {
     "category": "body-senses",
     "titleZh": "蚊子为什么偏偏咬你：不是血型，是皮肤在“报地址”",
     "titleEn": "Why Mosquitoes Bite You: Your Skin Is Broadcasting Your Address",
-    "tags": ["蚊子", "皮肤", "羧酸"]
+    "tags": [
+      "蚊子",
+      "皮肤",
+      "羧酸"
+    ]
   },
   "2026-12-22": {
     "category": "space-physics",
     "titleZh": "热水先结冰，可能只差一厘米",
     "titleEn": "Hot Water Freezing First May Just Be a Measurement Mix-up",
-    "tags": ["姆潘巴效应", "测量误差", "热学"]
+    "tags": [
+      "姆潘巴效应",
+      "测量误差",
+      "热学"
+    ]
   },
   "2026-12-23": {
     "category": "space-physics",
     "titleZh": "星星不是熄灭了，是城市把夜空点亮了",
     "titleEn": "The Stars Didn't Go Out — the City Lit Up the Night Sky",
-    "tags": ["光污染", "夜空", "星空"]
+    "tags": [
+      "光污染",
+      "夜空",
+      "星空"
+    ]
   },
   "2026-12-24": {
     "category": "mind-psych",
     "titleZh": "照片里的你，为什么总比镜子里难看",
     "titleEn": "Why You Look Worse in Photos Than in the Mirror",
-    "tags": ["镜子", "曝光效应", "自我认知"]
+    "tags": [
+      "镜子",
+      "曝光效应",
+      "自我认知"
+    ]
   },
   "2026-12-25": {
     "category": "space-physics",
     "titleZh": "雪为什么是白的，冰却是透明的",
     "titleEn": "Why Snow Is White While Ice Is Clear",
-    "tags": ["雪", "冰", "光散射"]
+    "tags": [
+      "雪",
+      "冰",
+      "光散射"
+    ]
+  },
+  "2026-12-26": {
+    "category": "space-physics",
+    "titleZh": "冬天的静电，为什么总在你开门时偷袭",
+    "titleEn": "Why Winter Static Always Gets You at the Door",
+    "tags": [
+      "静电",
+      "摩擦起电",
+      "干燥空气"
+    ]
   }
 }
