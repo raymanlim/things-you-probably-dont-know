@@ -1,5 +1,91 @@
 [
   {
+    "slug": "2026-12-27",
+    "date": "2026-12-27",
+    "titleZh": "微波炉里的两颗葡萄，为什么能打出等离子体火花",
+    "titleEn": "Why Two Grapes in a Microwave Can Make Plasma",
+    "category": "space-physics",
+    "tags": [
+      "微波炉",
+      "葡萄",
+      "等离子体"
+    ],
+    "cover": {
+      "src": "/covers/2026-12-27.webp",
+      "alt": "微波炉里的葡萄为什么冒火花：水二聚体共振、局域电场与等离子体"
+    },
+    "readingMinutes": 3,
+    "sourceCount": 1,
+    "intro": [],
+    "sections": [
+      {
+        "headingZh": "不是葡萄“导电”，是两颗水球在共振",
+        "headingEn": "It's Not Simple Conductivity — It's a Water-Dimer Resonance",
+        "pairs": [
+          {
+            "zh": "把两颗葡萄切成两半、靠得很近放进微波炉，有时会在中间看到明亮火花。它看起来像“水果导电”，但更准确的解释是：葡萄里的水让每一半都变成了一个小小的微波谐振器，而两颗靠在一起的葡萄又把电场集中到了中间那条窄缝里。",
+            "en": "Put two grape halves close together in a microwave and you may sometimes see a bright spark between them. It looks like “fruit conducts electricity,” but the better explanation is that the water inside each half turns it into a tiny microwave resonator. When two halves sit close together, the electric field becomes concentrated in the narrow gap between them."
+          },
+          {
+            "zh": "2019 年，Khattak、Bianucci 和 Slepkov 在《美国国家科学院院刊》（PNAS）上把这件事讲得更清楚：切开的葡萄可以看成一对含水二聚体，它们在微波频率下产生共振，让缝隙中的电场强到足以击穿空气。葡萄不是靠“金属”导电，而是靠形状、含水量和介电性质把微波能量聚到了一个很小的区域。",
+            "en": "In 2019, Khattak, Bianucci, and Slepkov gave a cleaner account in *PNAS*: a cut grape can behave as a water-dimer resonator, producing a resonance at microwave frequencies that concentrates the electric field in the gap until it can break down air. The grape is not acting like a piece of metal. Its shape, water content, and dielectric properties concentrate microwave energy into a very small region."
+          }
+        ]
+      },
+      {
+        "headingZh": "火花从哪里来",
+        "headingEn": "Where the Spark Comes From",
+        "pairs": [
+          {
+            "zh": "当缝隙里的电场足够强，空气会被电离，形成一小团等离子体。葡萄皮和果肉里的钠、钾等元素进入等离子体后，会参与发光；这也是为什么火花有时会带有黄橙色。等离子体会迅速升温、发光，然后消失，留下焦黑的痕迹。",
+            "en": "When the field in the gap becomes strong enough, air is ionized and forms a small plasma. Sodium, potassium, and other elements from the grape skin and flesh can enter the plasma and contribute to its glow, which is one reason the spark may look yellow-orange. The plasma heats up, emits light, and then disappears, leaving a scorched mark."
+          },
+          {
+            "zh": "这也是为什么这个现象看起来很“魔法”：你看到的不只是电流，而是微波能量被局部放大后，把空气变成了短暂的等离子体。",
+            "en": "That is why the effect looks almost magical: you are not just seeing an electric current. You are seeing microwave energy concentrated locally until it turns air into a brief plasma."
+          }
+        ]
+      },
+      {
+        "headingZh": "为什么是一对，而不是一颗",
+        "headingEn": "Why a Pair, Not a Single Grape",
+        "pairs": [
+          {
+            "zh": "单独一颗葡萄也能吸收微波，但很难在它内部形成足够强的局域电场。两颗葡萄靠近时，它们之间的缝隙就像一个“热点”：电场在这里叠加、集中，等离子体更容易在中间出现。葡萄的大小、含水量、切法、摆放距离，甚至微波炉的型号和转盘位置，都会影响结果。",
+            "en": "A single grape can absorb microwaves, but it is harder for the field to become concentrated enough inside it. When two grapes sit close together, the gap between them acts like a hot spot: the field adds up and concentrates there, making plasma more likely to form in the middle. Grape size, water content, how it is cut, spacing, and even the microwave model and turntable position all affect the outcome."
+          }
+        ]
+      },
+      {
+        "headingZh": "诚实的边界",
+        "headingEn": "The Honest Caveat",
+        "pairs": [
+          {
+            "zh": "这项研究解释的是实验室里可重复观察到的等离子体形成机制，不是“任何葡萄放进任何微波炉都会冒火”。不同水果、不同形状、不同功率都会改变结果；葡萄皮、表面水分和周围空气也会影响放电位置。更重要的是，这不是一个适合在家复现的实验：等离子体会烧焦食物、损坏微波炉内壁，严重时还可能引发火灾。",
+            "en": "The research explains a repeatable plasma-formation mechanism observed in the lab; it does not mean “any grape in any microwave will catch fire.” Different fruits, shapes, and power levels change the result, and grape skin, surface moisture, and surrounding air affect where the discharge occurs. More importantly, this is not a safe experiment to reproduce at home: plasma can scorch food, damage the microwave interior, and in serious cases start a fire."
+          }
+        ]
+      },
+      {
+        "headingZh": "实用建议",
+        "headingEn": "Practical takeaway",
+        "pairs": [
+          {
+            "zh": "不要在微波炉里加热两颗靠在一起的葡萄，也不要用其他水果、金属片或锡纸去“复现”这个现象。如果你只是想加热葡萄，把葡萄切成小块、放在微波炉安全的容器里，并盖上透气盖子；看到火花就立刻停止加热并断开电源。",
+            "en": "Do not heat two grapes placed close together in a microwave, and do not try to reproduce this with other fruit, metal pieces, or foil. If you simply want to warm grapes, cut them into small pieces, put them in a microwave-safe container, and cover with a vented lid. If you see sparks, stop heating immediately and disconnect the power."
+          }
+        ]
+      }
+    ],
+    "closing": [],
+    "sources": [
+      {
+        "label": "Khattak, H. K., Bianucci, P., & Slepkov, A. D. (2019). Linking plasma formation in grapes to microwave resonances of aqueous dimers. *Proceedings of the National Academy of Sciences*, 116(10), 4008–4013."
+      }
+    ],
+    "layout": "standard"
+  },
+  {
     "slug": "2026-12-26",
     "date": "2026-12-26",
     "titleZh": "冬天的静电，为什么总在你开门时偷袭",

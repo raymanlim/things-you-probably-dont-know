@@ -159,5 +159,15 @@
       "摩擦起电",
       "干燥空气"
     ]
+  },
+  "2026-12-27": {
+    "category": "space-physics",
+    "titleZh": "微波炉里的两颗葡萄，为什么能打出等离子体火花",
+    "titleEn": "Why Two Grapes in a Microwave Can Make Plasma",
+    "tags": [
+      "微波炉",
+      "葡萄",
+      "等离子体"
+    ]
   }
 }
