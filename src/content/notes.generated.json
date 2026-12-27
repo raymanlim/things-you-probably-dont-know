@@ -1,5 +1,105 @@
 [
   {
+    "slug": "2026-12-28",
+    "date": "2026-12-28",
+    "titleZh": "面包变硬，不是因为干了，是淀粉在偷偷结晶",
+    "titleEn": "Bread Goes Stale Not Because It Dries Out, But Because Starch Crystallizes",
+    "category": "chem-materials",
+    "tags": [
+      "淀粉回生",
+      "面包老化",
+      "食品科学"
+    ],
+    "cover": {
+      "src": "/covers/2026-12-28.webp",
+      "alt": "面包变硬不是干了是淀粉在结晶：淀粉回生、冰箱温度与复热为什么有效"
+    },
+    "readingMinutes": 3,
+    "sourceCount": 3,
+    "intro": [],
+    "sections": [
+      {
+        "headingZh": "密封袋里的面包照样变硬",
+        "headingEn": "Bread in a Sealed Bag Still Goes Stale",
+        "pairs": [
+          {
+            "zh": "把一片面包放进密封袋，第二天它照样变硬、掉渣，口感发粉。这说明“变干”解释不了面包老化的大部分：真正的主角是淀粉，尤其是支链淀粉在储存过程中慢慢重新排列、结晶，也就是食品科学里说的“回生”（retrogradation）。",
+            "en": "Put a slice of bread in a sealed bag and by the next day it is firm and crumbly, even though no water escaped. That is the first clue that drying out is not the whole story. The main character is starch — especially amylopectin, whose chains slowly realign and recrystallize during storage, a process food scientists call retrogradation."
+          },
+          {
+            "zh": "面包出炉时，淀粉已经被糊化，分子链乱成一团、能锁住水。冷却后，直链淀粉在几小时内先“回生”，把面包瓤的骨架定下来；真正让面包在几天里越放越硬的，是支链淀粉更慢的结晶过程。Gray 与 BeMiller 在 2003 年的综述里把这条分子线索讲得很清楚：老化不等于失水，密封包装只能挡住水分蒸发，挡不住淀粉链重新排队。",
+            "en": "When bread leaves the oven, its starch is gelatinized — chains are disordered and hold water. As it cools, amylose retrogrades within hours and sets the crumb structure; the slower crystallization of amylopectin is what keeps firming the crumb over the following days. Gray and BeMiller's 2003 review lays out this molecular picture: staling is not the same as drying, and a sealed bag blocks evaporation but not the starch chains from re-aligning."
+          }
+        ]
+      },
+      {
+        "headingZh": "冰箱为什么帮了倒忙",
+        "headingEn": "Why the Fridge Works Against You",
+        "pairs": [
+          {
+            "zh": "回生速度对温度很敏感，而它的“高速区间”恰好落在冷藏室附近：大约 0–4°C 的低温会加快淀粉结晶，反而比 20 多度的室温老化得更快。等到零下 18°C 的冷冻室，分子活动被压得很低，回生才基本被按下暂停键。",
+            "en": "Retrogradation is sensitive to temperature, and its fast lane happens to sit right around refrigerator temperature: roughly 0–4°C speeds up starch crystallization, so bread actually firms faster there than at a room temperature of 20-odd degrees. Only in a freezer at about -18°C does molecular mobility drop low enough to essentially pause retrogradation."
+          },
+          {
+            "zh": "所以“面包放冰箱”要分两半说。冷藏确实能减慢霉菌生长，如果你两三天内吃得完，室温密封反而口感更好；如果一周都吃不完，切片密封后直接冷冻，比冷藏更划算。这也是很多面包店建议“当天吃不完就冷冻”的原因。",
+            "en": "So \"put bread in the fridge\" needs splitting in two. Refrigeration does slow mold, and if you will finish the loaf in two or three days, sealed at room temperature tastes better. If it will last a week, slice it, seal it, and freeze it — that beats the fridge. It is why many bakeries tell you to freeze, not refrigerate, what you cannot finish today."
+          }
+        ]
+      },
+      {
+        "headingZh": "回生是可以暂时“骗回去”的",
+        "headingEn": "Retrogradation Can Be Temporarily Reversed",
+        "pairs": [
+          {
+            "zh": "已经变硬的面包，喷点水、用 150–180°C 的烤箱烤几分钟，或者微波十几秒，往往能重新变软。原因是回生淀粉的晶体在加热到六十多度以上时会重新熔化、重新吸水，这个过程叫“再糊化”。不过这只是暂时的：面包放凉后，淀粉会再次回生，硬回来。",
+            "en": "Stale bread often softens again if you sprinkle it with water and bake it at 150–180°C for a few minutes, or microwave it for ten-odd seconds. Heating past roughly 60°C melts the retrograded starch crystals and lets them take up water again — re-gelatinization. The fix is temporary, though: once the bread cools, the starch retrogrades again and the firmness returns."
+          },
+          {
+            "zh": "烤面包机和烤箱让面包变脆，是另一条路：高温把表面水分赶走，美拉德反应和焦糖化带来香气与颜色。所以“烤一下”同时在做两件事，瓤被短暂软化，壳被烘干变脆。",
+            "en": "Toasting and oven baking take a different route: high heat drives water off the surface, and Maillard reactions and caramelization add aroma and color. So \"toasting it\" is doing two things at once — briefly softening the crumb while drying the crust crisp."
+          }
+        ]
+      },
+      {
+        "headingZh": "证据的边界",
+        "headingEn": "Where the Evidence Stops",
+        "pairs": [
+          {
+            "zh": "上面说的是面包老化的一般机制，不是每条面包的精确时间表。配方影响很大：油脂、糖、乳化剂、酶制剂、酸面团和较高的含水量都会改变回生速度；不同研究的温度、包装和硬度测量方法也不一样。所谓“冷藏最快”说的是老化速率的大致趋势，具体到你家冰箱的 2°C 还是 6°C、面包是吐司还是法棍，差异不小。",
+            "en": "The mechanism above is the general picture of bread staling, not a precise timetable for every loaf. Recipe matters a lot: fat, sugar, emulsifiers, enzymes, sourdough, and higher water content all change how fast retrogradation runs, and studies differ in temperature, packaging, and how firmness is measured. \"The fridge is fastest\" describes the broad trend in staling rate; whether your fridge sits at 2°C or 6°C, and whether the bread is toast or baguette, makes a real difference."
+          },
+          {
+            "zh": "还有一条常被忽略：冷冻不是魔法。冰晶长大、反复冻融会破坏面包瓤的结构，所以冷冻面包最好一次分装、吃多少拿多少，不要反复解冻再冻回去。",
+            "en": "One more thing is often missed: freezing is not magic. Growing ice crystals and repeated freeze-thaw cycles damage the crumb, so portion the bread before freezing, take out only what you will eat, and do not thaw and refreeze the same slice."
+          }
+        ]
+      },
+      {
+        "headingZh": "实用建议",
+        "headingEn": "Practical takeaway",
+        "pairs": [
+          {
+            "zh": "两三天内能吃完，室温、密封、避光放着；吃不完就切片密封冷冻，吃的时候不用解冻，直接烤或微波。已经变硬的面包可以喷水复烤，但放凉还会再硬。最后，看到霉点不要只切掉那一块：霉菌的菌丝和毒素可能已经扩散到看起来正常的部分，整块扔掉更安全。",
+            "en": "If you will finish it within two or three days, keep it sealed at room temperature, away from light. If not, slice it, seal it, and freeze it; reheat straight from frozen in the oven or microwave without thawing first. Bread that has already gone firm can be revived with a sprinkle of water and a few minutes of heat, but it will firm up again once cool. And if you see mold, do not just cut off the spot: fungal hyphae and toxins may already have spread into the part that looks fine, so it is safer to throw out the loaf."
+          }
+        ]
+      }
+    ],
+    "closing": [],
+    "sources": [
+      {
+        "label": "Gray, J. A., & BeMiller, J. N. (2003). Bread Staling: Molecular Basis and Control. *Comprehensive Reviews in Food Science and Food Safety*, 2(1), 1–21. DOI: 10.1111/j.1541-4337.2003.tb00011.x"
+      },
+      {
+        "label": "Fadda, C., Sanguinetti, A. M., Del Caro, A., Collar, C., & Piga, A. (2014). Bread Staling: Updating the View. *Comprehensive Reviews in Food Science and Food Safety*, 13(4), 473–492. DOI: 10.1111/1541-4337.12064"
+      },
+      {
+        "label": "Wang, S., Li, C., Copeland, L., Niu, Q., & Wang, S. (2015). Starch Retrogradation: A Comprehensive Review. *Comprehensive Reviews in Food Science and Food Safety*, 14(5), 568–585. DOI: 10.1111/1541-4337.12143"
+      }
+    ],
+    "layout": "standard"
+  },
+  {
     "slug": "2026-12-27",
     "date": "2026-12-27",
     "titleZh": "微波炉里的两颗葡萄，为什么能打出等离子体火花",
