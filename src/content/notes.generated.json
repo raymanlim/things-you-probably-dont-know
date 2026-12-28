@@ -1,5 +1,112 @@
 [
   {
+    "slug": "2026-12-29",
+    "date": "2026-12-29",
+    "titleZh": "鸡皮疙瘩不是皮肤在发抖，是毛囊被一根小肌肉拉了起来",
+    "titleEn": "Goosebumps Are Not Shivering Skin: They're Follicles Pulled Upright by a Tiny Muscle",
+    "category": "body-senses",
+    "tags": [
+      "鸡皮疙瘩",
+      "立毛肌",
+      "毛囊干细胞"
+    ],
+    "cover": {
+      "src": "/covers/2026-12-29.webp",
+      "alt": "鸡皮疙瘩是怎么来的：立毛肌、交感神经与毛囊干细胞"
+    },
+    "readingMinutes": 4,
+    "sourceCount": 4,
+    "intro": [],
+    "sections": [
+      {
+        "headingZh": "毛囊不是自己竖起来的",
+        "headingEn": "The Follicle Is Pulled, Not Inflated",
+        "pairs": [
+          {
+            "zh": "冬天从浴室出来，胳膊上冒出一层小疙瘩。直觉会说“皮肤在收缩”，但真正的动作发生在每根汗毛下面：一束叫立毛肌（arrector pili muscle）的平滑肌收缩，把毛囊从斜躺拽向直立，毛发竖起来，毛囊口周围的皮肤被顶成一个小丘。不是整块皮肤起了波浪，是无数个毛囊各自被拉了一下。",
+            "en": "Step out of a hot shower into a cold room and your arms prickle with tiny bumps. The skin looks as if it is contracting, but the action sits under each hair: a small smooth muscle called the arrector pili contracts, pulls the follicle from its slanted resting angle toward upright, and lifts the skin around the pore into a little hill. The skin is not rippling as a sheet; countless individual follicles are being tugged."
+          },
+          {
+            "zh": "立毛肌受交感神经支配，属于“自动驾驶”的那一路。你不需要想着让汗毛竖起来，冷空气、惊吓或一阵强烈的情绪就能触发它。这个反应在生理学里叫立毛反射（piloerection）；“鸡皮疙瘩”是它露在皮肤表面的样子。",
+            "en": "The arrector pili is innervated by the sympathetic nervous system, the branch that runs without conscious instruction. You do not decide to raise your arm hair; cold air, a startle, or a surge of emotion can trigger it. Physiologists call the response piloerection; goosebumps are its visible surface."
+          }
+        ]
+      },
+      {
+        "headingZh": "在动物身上，竖毛是一层空气外套",
+        "headingEn": "In Furred Animals, It Is an Air Jacket",
+        "pairs": [
+          {
+            "zh": "对毛发浓密的动物，竖毛不是装饰。毛干立起来，毛与毛之间困住更多静止空气，空气是热的不良导体，这层“外套”能减少体表散热；遇到威胁时，蓬起的毛也让身体看起来更大。达尔文在 1872 年的《人类和动物的表情》里就把立毛反应放进了情绪表达的讨论：恐惧、愤怒或受惊时，身体会做出这套古老的准备动作。",
+            "en": "In a densely furred animal, piloerection is not cosmetic. Upright hairs trap a thicker layer of still air, and still air is a poor conductor of heat, so the coat can slow heat loss; in a confrontation, a puffed-up outline also makes the animal look larger. Darwin already placed piloerection in his 1872 discussion of emotional expression in *The Expression of the Emotions in Man and Animals*: fear, anger, or alarm recruits this old bodily preparation."
+          },
+          {
+            "zh": "人类的体毛稀疏得多，靠竖起汗毛来保暖，收益远没有猫或熊那么大。可这套神经回路没有消失，于是它同时挂在两种完全不同的场景上：真冷，和“被什么东西击中了”。前者是体温调节的旧线路，后者更像情绪系统借用了同一套硬件。",
+            "en": "Humans have far sparser hair, so raising our body hair buys much less insulation than it does for a cat or a bear. The circuit has not disappeared, though, and it now shows up in two very different situations: genuine cold, and being emotionally struck by something. The first is an old thermoregulatory route; the second looks like the emotion system borrowing the same hardware."
+          }
+        ]
+      },
+      {
+        "headingZh": "2020 年《Cell》：立毛肌还给毛囊干细胞搭了个窝",
+        "headingEn": "A 2020 *Cell* Paper Found a Stem-Cell Niche",
+        "pairs": [
+          {
+            "zh": "2020 年，Shwartz 等人在《Cell》发表了一项小鼠研究，把镜头从“毛为什么竖起来”推进到毛囊里的干细胞。研究显示，立毛肌和交感神经组成一个双组件微环境：交感神经与毛囊干细胞形成类似突触的连接，通过去甲肾上腺素调节干细胞；立毛肌则维持交感神经对毛囊干细胞的支配。去掉去甲肾上腺素信号后，毛囊干细胞会进入更深的静息状态，细胞周期和代谢下调，Foxp1、Fgf18 等静息相关因子上升。",
+            "en": "In 2020, Shwartz and colleagues published a mouse study in *Cell* that moved the camera from “why the hair stands up” to the stem cells inside the follicle. They found that the arrector pili muscle and sympathetic nerves form a two-part niche: sympathetic nerves make synapse-like contacts with hair follicle stem cells and regulate them through norepinephrine, while the muscle maintains that sympathetic innervation. Without norepinephrine signaling, the stem cells enter deeper quiescence, down-regulating the cell cycle and metabolism and up-regulating quiescence regulators such as Foxp1 and Fgf18."
+          },
+          {
+            "zh": "这项研究还发现，发育过程中毛囊干细胞的子代细胞会分泌 Sonic Hedgehog（SHH），反过来指导这个“肌肉—神经”微环境形成；到了成年，这套微环境再参与控制毛囊再生。换句话说，鸡皮疙瘩背后的那束小肌肉不只是把毛拉直，它还像一个支撑神经信号的底座。这里要画一条边界：这是小鼠实验，说明的是一套发育与干细胞调控机制，不能直接推导成“人类多起鸡皮疙瘩就能长头发”。",
+            "en": "The same study found that during development, progeny of hair follicle stem cells secrete Sonic Hedgehog (SHH) to direct the formation of this muscle-nerve niche; in adults, the niche in turn helps control hair follicle regeneration. In other words, the tiny muscle behind a goosebump is not only a hair-puller; it also acts as a support for nerve signaling. One boundary matters: this is a mouse study of development and stem-cell regulation, not evidence that making yourself shiver will grow hair in humans."
+          }
+        ]
+      },
+      {
+        "headingZh": "情绪性鸡皮疙瘩，是“被打动”的一条生理线索",
+        "headingEn": "Emotional Goosebumps as a Clue to Being Moved",
+        "pairs": [
+          {
+            "zh": "情绪性鸡皮疙瘩也不是都市传说。Benedek 与 Kaernbach 在 2011 年的《Biological Psychology》研究里，用音乐和电影片段诱发立毛反应，并用光学记录系统直接观察皮肤上的竖毛。与匹配的对照条件相比，出现立毛时，阶段性皮肤电活动增强，呼吸深度也增加；作者认为，情绪性立毛可以作为“被触动、被打动”状态的一个有用指标。",
+            "en": "Emotional goosebumps are not an urban legend either. In a 2011 *Biological Psychology* study, Benedek and Kaernbach elicited piloerection with music and film clips and used an optical recording system to observe visible goosebumps directly. Compared with matched control conditions, piloerection came with stronger phasic electrodermal activity and greater breathing depth; the authors argued that emotional piloerection is a useful indicator of the state of being moved or touched."
+          },
+          {
+            "zh": "但“相关”不等于“因果”。这类实验能说明立毛和情绪唤起、呼吸、出汗等自主神经活动一起出现，不能说明鸡皮疙瘩制造了感动，也不能把一次鸡皮疙瘩当成某种情绪的唯一证据。音乐、电影、实验室环境都只是有限样本；有些人天生更容易起鸡皮疙瘩，有些人几乎不明显，这本身也在正常差异里。",
+            "en": "But correlation is not causation. These experiments show that piloerection travels with emotional arousal and autonomic changes such as breathing and sweating; they do not show that goosebumps create the feeling of being moved, nor can one episode serve as unique proof of an emotion. Music, film, and a laboratory are limited samples; some people are naturally more prone to visible goosebumps, while others barely show them, and that variation is normal."
+          }
+        ]
+      },
+      {
+        "headingZh": "实用建议：别把鸡皮疙瘩当温度计",
+        "headingEn": "A Practical Note: Do Not Use Goosebumps as a Thermometer",
+        "pairs": [
+          {
+            "zh": "鸡皮疙瘩能提示“冷”或“强烈唤起”，但它不是核心体温的可靠读数。人在受惊、听歌、看戏时也会起鸡皮疙瘩；反过来，冷到发抖之前，身体也可能已经失温。实用的做法很朴素：在寒冷环境里，一旦皮肤起疙瘩、手指发僵或开始不自主颤抖，就加一层防风衣物、找地方避风，别用“我还没觉得冷”来硬扛。",
+            "en": "Goosebumps can signal cold or strong arousal, but they are not a reliable readout of core temperature. People get them when startled, listening to music, or watching a scene; conversely, the body can be losing heat before shivering becomes obvious. The practical move is plain: in a cold environment, if your skin raises bumps, your fingers stiffen, or you begin to shiver involuntarily, add a windproof layer and get out of the wind rather than trusting “I do not feel cold yet.”"
+          },
+          {
+            "zh": "至于情绪性的那一种，不需要处理。它更像身体在你说出“我被击中了”之前，先替你按了一下开关。",
+            "en": "As for the emotional kind, it needs no treatment. It is more like the body pressing a switch before you have found the words to say, “That got me.”"
+          }
+        ]
+      }
+    ],
+    "closing": [],
+    "sources": [
+      {
+        "label": "Shwartz, Y., Gonzalez-Celeiro, M., Chen, C.-L., et al. (2020). Cell Types Promoting Goosebumps Form a Niche to Regulate Hair Follicle Stem Cells. *Cell*, 182(3), 578–593.e19. DOI: 10.1016/j.cell.2020.06.031."
+      },
+      {
+        "label": "Benedek, M., & Kaernbach, C. (2011). Physiological correlates and emotional specificity of human piloerection. *Biological Psychology*, 86(3), 320–329. DOI: 10.1016/j.biopsycho.2010.12.012."
+      },
+      {
+        "label": "Darwin, C. (1872). *The Expression of the Emotions in Man and Animals*. London: John Murray."
+      },
+      {
+        "label": "Piloerection or Pilomotor Reflex. In *Encyclopedia of Neuroscience* (2009). DOI: 10.1007/978-3-540-29678-2_4591."
+      }
+    ],
+    "layout": "standard"
+  },
+  {
     "slug": "2026-12-28",
     "date": "2026-12-28",
     "titleZh": "面包变硬，不是因为干了，是淀粉在偷偷结晶",
