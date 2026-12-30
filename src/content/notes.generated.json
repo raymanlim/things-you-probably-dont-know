@@ -1,5 +1,95 @@
 [
   {
+    "slug": "2026-12-31",
+    "date": "2026-12-31",
+    "titleZh": "爆米花不是“炸”开的，是玉米被自己那口气撑破了壳",
+    "titleEn": "Popcorn Doesn't Explode: the Kernel Bursts Its Own Hull With Steam",
+    "category": "space-physics",
+    "tags": [
+      "爆米花",
+      "水蒸气",
+      "食品物理"
+    ],
+    "cover": {
+      "src": "/covers/2026-12-31.webp",
+      "alt": "爆米花为什么会在180°C爆开：10个大气压的水蒸气、淀粉做的腿与一声“啪”的物理"
+    },
+    "readingMinutes": 4,
+    "sourceCount": 5,
+    "intro": [],
+    "sections": [
+      {
+        "headingZh": "第一粒爆开的时候，锅里发生了什么",
+        "headingEn": "What Happens When the First Kernel Pops",
+        "pairs": [
+          {
+            "zh": "干玉米粒倒进冷锅，开火，先是一阵安静的加热，然后“啪”的一声，第一粒弹起来，接着是一连串越来越密的爆裂。多数人把这当成“玉米被烤胀了”，但 2015 年，Emmanuel Virot 与 Alexandre Ponomarenko 在《Journal of the Royal Society Interface》发表《Popcorn: critical temperature, jump and sound》，把它拆成了三个更具体的问题：它为什么在某个温度爆开，为什么能跳起来，那声“啪”又是从哪里来的。他们的答案指向一个很小的压力容器。",
+            "en": "Dry kernels go into a cold pot. Heat is applied, and for a while nothing much happens; then a single \"pop\" sends the first kernel into the air, followed by a crackle that builds. Most of us file this under \"the corn got toasted and expanded.\" In 2015, Emmanuel Virot and Alexandre Ponomarenko took the question apart in *Popcorn: critical temperature, jump and sound* in the *Journal of the Royal Society Interface* and asked three more concrete things: why does it burst at a particular temperature, why does it jump, and where does the \"pop\" come from? Their answer points to a very small pressure vessel."
+          }
+        ]
+      },
+      {
+        "headingZh": "180°C：一颗玉米粒大小的压力容器",
+        "headingEn": "180°C: A Pressure Vessel the Size of a Kernel",
+        "pairs": [
+          {
+            "zh": "爆裂玉米粒里大约有 13.5% 到 14% 的水，外面包着一层坚硬、致密的果皮。加热时，内部的水变成蒸汽，果皮把蒸汽关在里面；高温和水的共同作用又让淀粉糊化，变成一团黏稠的凝胶。温度继续上升，壳内压力跟着升高。按水的饱和蒸气压估算，到 180°C 时内部压力约为 10 个大气压（约 1 兆帕）——这时果皮撑不住了，裂开。裂缝一出现，压力骤降，过热的水瞬间闪蒸成蒸汽，把糊化的淀粉吹成泡沫；泡沫冷却定型，就成了我们咬到的蓬松结构。1983 年 Hoseney 等人在《Journal of Cereal Science》描述的“爆裂机制”，核心正是这层果皮、蒸汽压力和糊化淀粉的配合。",
+            "en": "A popcorn kernel holds roughly 13.5–14% water inside a hard, dense hull. As it heats, that water turns to steam, and the hull keeps the steam trapped; heat and water also gelatinize the starch into a thick gel. Temperature keeps climbing, and so does the pressure inside. At 180°C, the saturation pressure of water is about 10 atmospheres (roughly 1 MPa), and the hull gives way. The moment a crack opens, the pressure drops, superheated water flashes into steam, and the gelatinized starch is blown into a foam that sets as it cools. That foam is the fluffy thing you bite into. The \"mechanism of popcorn popping\" described by Hoseney and colleagues in the *Journal of Cereal Science* in 1983 is essentially this partnership of hull, steam pressure, and gelatinized starch."
+          }
+        ]
+      },
+      {
+        "headingZh": "那声“啪”，和一条淀粉做的腿",
+        "headingEn": "The \"Pop\" and a Leg Made of Starch",
+        "pairs": [
+          {
+            "zh": "Virot 与 Ponomarenko 用高速摄影和同步录音拍下了爆开过程：外壳在几毫秒内开始破裂，整个爆开只有百分之几秒。更意外的是跳跃。爆开的玉米粒常常不是原地炸开，而是伸出一段被压在地上的淀粉“腿”，像弹簧一样把整粒弹起来，有时还会翻个跟头。研究者说，它介于两类运动系统之间：靠断裂弹射的植物，和靠肌肉跳跃的动物。至于声音，同步录像与声学记录显示，那声熟悉的“啪”来自水蒸气的释放，而不只是壳裂开的脆响。",
+            "en": "Virot and Ponomarenko filmed the event with high-speed cameras and synchronized audio: the hull begins to fracture within milliseconds, and the whole burst takes a few hundredths of a second. The jump is the bigger surprise. A popping kernel often does not simply burst in place; it pushes out a \"leg\" of starch that is compressed against the ground and then springs back, launching the kernel, sometimes into a somersault. The authors place popcorn between two kinds of moving systems: plants that catapult via fracture, and animals that jump with muscles. As for the sound, the synchronized video and acoustic recordings suggest that the familiar \"pop\" comes from the release of water vapour, not just the snap of the shell."
+          }
+        ]
+      },
+      {
+        "headingZh": "不是每颗玉米都能爆",
+        "headingEn": "Not Every Corn Kernel Can Pop",
+        "pairs": [
+          {
+            "zh": "爆裂玉米（*Zea mays everta*）之所以能爆，靠的不只是淀粉，还有一层足够厚、足够硬的果皮来当压力壳。1993 年，Mohamed、Ashman 与 Kirleis 在《Journal of Food Science》报告，果皮厚度等籽粒物理特征与微波爆裂品质相关。甜玉米或马齿玉米的果皮和淀粉组合不同，加热时通常不会像爆裂玉米那样整体爆开，而更容易变软、裂开或只局部鼓起。水分同样关键：太干，蒸汽不足；太湿，爆不开或口感发韧。Gökmen 在 2004 年比较了不同含水率与爆裂方式对爆裂特性的影响，说明含水率不是无关紧要的小细节。",
+            "en": "What makes popcorn (*Zea mays everta*) pop is not starch alone but a hull thick and tough enough to serve as a pressure shell. In 1993, Mohamed, Ashman, and Kirleis reported in the *Journal of Food Science* that pericarp thickness and other kernel physical traits are related to microwave popping quality. Sweet corn and dent corn have different hulls and starch, so they usually do not burst as a whole the way popcorn does; they more often soften, split, or puff only locally. Moisture matters just as much: too dry and there is not enough steam; too wet and the kernel may fail to pop or come out tough. Gökmen compared moisture levels and popping methods in 2004 and showed that water content is not a minor detail."
+          }
+        ]
+      },
+      {
+        "headingZh": "证据边界与一条实用建议",
+        "headingEn": "Evidence Limits and a Practical Tip",
+        "pairs": [
+          {
+            "zh": "需要把结论收紧。2015 年的工作是实验室里的物理测量，180°C 和“压力容器”是对爆裂过程的理想化描述；不同品种、含水率、加热方式都会让结果偏移。“啪”来自水蒸气释放，是基于同步视频与录音提出的解释，不是对所有爆米花的逐粒验证。1983 年的机制论文和 1993 年的果皮研究提供的是食品科学层面的支持，不能读成“每粒玉米都会在 180°C 准时爆开”。实用建议则很日常：玉米粒密封保存，别受潮也别长期敞口风干；下锅前先试爆三粒，判断这批玉米是否还有活力；爆裂声间隔拉长到两三秒一次时就该离火，整个过程别离开灶台。若玉米粒放得太干、总是爆不开，民间常做法是在密封罐里加一小勺水“回潮”几天——这不是论文结论，效果因批次而异。",
+            "en": "The conclusion needs tightening. The 2015 work is a laboratory physics study; 180°C and the pressure-vessel picture are idealizations, and variety, moisture, and heating method all shift the numbers. The idea that the \"pop\" comes from water-vapour release is a proposal based on synchronized video and audio, not a kernel-by-kernel verification of every batch. The 1983 mechanism paper and the 1993 pericarp study provide food-science support; they should not be read as a promise that every kernel bursts on schedule at 180°C. The practical advice is ordinary: keep kernels sealed and away from both damp and prolonged open air; test-pop three kernels to see whether a batch still has life; take the pot off the heat once the pops slow to one every two or three seconds, and do not walk away from the stove. If old kernels are too dry to pop, a common home trick is to add a teaspoon of water to the sealed jar and let them \"rehydrate\" for a few days. That is folklore, not a finding from these papers, and results vary by batch."
+          }
+        ]
+      }
+    ],
+    "closing": [],
+    "sources": [
+      {
+        "label": "Virot, E., & Ponomarenko, A. (2015). Popcorn: critical temperature, jump and sound. *Journal of the Royal Society Interface*, 12(104), 20141247. DOI: 10.1098/rsif.2014.1247."
+      },
+      {
+        "label": "Hoseney, R. C., Zeleznak, K., & Abdelrahman, A. (1983). Mechanism of popcorn popping. *Journal of Cereal Science*, 1(1), 43–52. DOI: 10.1016/S0733-5210(83)80007-1."
+      },
+      {
+        "label": "Mohamed, A. A., Ashman, R. B., & Kirleis, A. W. (1993). Pericarp thickness and other kernel physical characteristics relate to microwave popping quality of popcorn. *Journal of Food Science*, 58(2), 342–346. DOI: 10.1111/j.1365-2621.1993.tb04271.x."
+      },
+      {
+        "label": "Gökmen, S. (2004). Effects of moisture content and popping method on popping characteristics of popcorn. *Journal of Food Engineering*, 65(3), 357–362. DOI: 10.1016/j.jfoodeng.2004.01.034."
+      },
+      {
+        "label": "The Popcorn Board. \"How Popcorn Pops.\" popcorn.org. Accessed 2026-12-31. (Optimal kernel moisture cited as about 13.5–14%.)"
+      }
+    ],
+    "layout": "standard"
+  },
+  {
     "slug": "2026-12-30",
     "date": "2026-12-30",
     "titleZh": "雨后的土腥味，是土壤微生物在发信号",

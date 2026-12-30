@@ -199,5 +199,15 @@
       "放线菌",
       "雨后气味"
     ]
+  },
+  "2026-12-31": {
+    "category": "space-physics",
+    "titleZh": "爆米花不是“炸”开的，是玉米被自己那口气撑破了壳",
+    "titleEn": "Popcorn Doesn't Explode: the Kernel Bursts Its Own Hull With Steam",
+    "tags": [
+      "爆米花",
+      "水蒸气",
+      "食品物理"
+    ]
   }
 }
