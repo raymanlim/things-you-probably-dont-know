@@ -1,5 +1,121 @@
 [
   {
+    "slug": "2026-12-30",
+    "date": "2026-12-30",
+    "titleZh": "雨后的土腥味，是土壤微生物在发信号",
+    "titleEn": "The Smell After Rain Is Soil Microbes Sending a Signal",
+    "category": "life-science",
+    "tags": [
+      "土臭素",
+      "放线菌",
+      "雨后气味"
+    ],
+    "cover": {
+      "src": "/covers/2026-12-30.webp",
+      "alt": "雨后的土腥味从哪来：土臭素、放线菌、雨滴气溶胶与跳虫传播孢子"
+    },
+    "readingMinutes": 5,
+    "sourceCount": 7,
+    "intro": [],
+    "sections": [
+      {
+        "headingZh": "那阵味道有个名字，但它不是一种分子",
+        "headingEn": "Petrichor Has a Name, Not One Molecule",
+        "pairs": [
+          {
+            "zh": "一场雨刚落在晒热的路面或干土上，空气里会突然冒出一种气味：凉、潮，带一点土腥，也有一点像旧地下室。1964 年，澳大利亚 CSIRO 的 Isabel Bear 与 Richard Thomas 在《Nature》给这股气味起名“petrichor”，词根来自希腊语的石头和神液。他们注意到，这种气味常从被雨打湿的岩石和土壤中释放，而且会在干燥环境里积累。",
+            "en": "When rain first strikes sun-warmed pavement or dry soil, the air suddenly fills with a cool, damp, slightly earthy scent, sometimes tinged with an old basement. In 1964, Isabel Bear and Richard Thomas at Australia’s CSIRO named it “petrichor” in *Nature*, drawing on Greek roots for stone and the fluid of the gods. They noticed that the smell is released when rain wets certain rocks and soils and can build up under dry conditions."
+          },
+          {
+            "zh": "后来的化学分析把“雨后味”拆得更细：土臭素（geosmin）提供最醒目的土腥底味，2-甲基异莰醇（2-MIB）也常出现，此外还有植物和土壤释放的多种挥发性有机物。所以，一个人说“雨味”，闻到的其实是一小团混合物，不是某一瓶叫“雨后”的香精。",
+            "en": "Later chemical work split “rain smell” into components: geosmin supplies the unmistakable earthy base, 2-methylisoborneol (2-MIB) often appears alongside it, and plants and soil add many other volatile organic compounds. When someone says “rain smell,” they are describing a small chemical mixture, not a single bottled fragrance called “after rain.”"
+          }
+        ]
+      },
+      {
+        "headingZh": "土臭素来自看不见的放线菌",
+        "headingEn": "Geosmin Comes From Invisible Actinomycetes",
+        "pairs": [
+          {
+            "zh": "土臭素不是泥土本身的味道。1965 年，Nancy Gerber 与 Hubert Lechevalier 从放线菌中分离出这种化合物；这类细菌中最有名的一群是链霉菌（*Streptomyces*）。它们在土壤里长成细长菌丝，分解枯叶、纤维素和其他有机物，同时把土臭素释放到空气里。你闻到的“土”，有时更像是微生物代谢留下的气味签名。",
+            "en": "Geosmin does not come from soil particles themselves. In 1965, Nancy Gerber and Hubert Lechevalier isolated it from actinomycetes, a group of bacteria whose best-known members include *Streptomyces*. They grow as fine filaments in soil, break down dead leaves, cellulose, and other organic matter, and release geosmin into the air. The “earth” you smell is sometimes a chemical signature left by microbial metabolism."
+          },
+          {
+            "zh": "2007 年，Jiang、He 与 Cane 在《Nature Chemical Biology》报告了链霉菌合成土臭素的关键酶：一种双功能酶把一个普通倍半萜前体转成 geosmin。这也解释了一个有点反直觉的事实：产生强烈气味的分子不必很复杂，它完全可以由细菌从常见碳骨架改造出来。不过，并非所有放线菌都产生同样多的土臭素；菌种、营养、湿度和生长阶段都会改变释放量。",
+            "en": "In 2007, Jiang, He, and Cane reported in *Nature Chemical Biology* a key enzyme used by *Streptomyces* to make geosmin: a bifunctional enzyme converts an ordinary sesquiterpene precursor into the earthy molecule. That helps explain a slightly counterintuitive point: a compound with a powerful smell need not be structurally elaborate; bacteria can remodel a common carbon skeleton. Not every actinomycete makes the same amount, though. Species, nutrients, moisture, and growth stage all change how much is released."
+          }
+        ]
+      },
+      {
+        "headingZh": "雨滴不是把气味冲出来，而是把它“弹”到空中",
+        "headingEn": "Rain Does Not Wash the Smell Out; It Ejects It",
+        "pairs": [
+          {
+            "zh": "直觉上，雨像是把土里的气味溶出来。2017 年，Joung 等人在《Nature Communications》用高速摄影和土壤实验描述了另一条路径：雨滴撞击多孔土面时会困住微小气泡，气泡随射流破裂，把含有土臭素和微生物的细小液滴送进空气。研究用*Corynebacterium glutamicum*做示踪，测得单个雨滴可带出约 0.01% 的土壤细菌；部分细菌形成气溶胶后仍能存活一小时以上。",
+            "en": "Intuitively, rain seems to dissolve a smell out of the ground. In 2017, Joung and colleagues used high-speed imaging and soil experiments in *Nature Communications* to describe another route: a raindrop striking porous soil traps tiny air bubbles, and when those bubbles burst in the resulting jet, they launch fine droplets carrying geosmin and microorganisms into the air. Using *Corynebacterium glutamicum* as a tracer, they estimated that a single raindrop can carry out about 0.01% of the soil bacteria; some bacteria remained viable in aerosols for more than an hour."
+          },
+          {
+            "zh": "这条机制也解释了为什么最浓的土味常出现在“第一场雨”或久旱后的阵雨里：干土表面有更多可被扰动和雾化的颗粒，雨滴又有足够的冲击力。它不表示每一场雨都会产生同样强度的气味。2023 年 Busby 等人的田间测量发现，土壤受扰动后，土臭素和 2-MIB 的释放会明显变化；在未受扰动的空气样品中，土臭素甚至常常低于检测限。",
+            "en": "This mechanism also helps explain why the strongest earthy smell often arrives with the first rain after a dry spell: a dry surface offers more particles that can be disturbed and aerosolized, and the drops have enough impact to do the work. It does not mean every shower produces the same intensity. In field measurements published by Busby and colleagues in 2023, disturbing soil changed the release of geosmin and 2-MIB; in undisturbed air samples, geosmin was often below the detection limit."
+          }
+        ]
+      },
+      {
+        "headingZh": "土臭素不只是“废弃物”，它还会招来搬运孢子的跳虫",
+        "headingEn": "Geosmin Can Also Summon Spore-Carrying Springtails",
+        "pairs": [
+          {
+            "zh": "气味分子为什么会被保留下来？一个可能的线索来自土壤食物网。2020 年，Becher 等人在《Nature Microbiology》报告：链霉菌释放的土臭素和 2-MIB 会吸引一种小型土壤节肢动物——跳虫（springtail）。跳虫被气味引来后，会接触细菌菌落并携带孢子；实验里，被吸引的跳虫携带了可培养的链霉菌，随后把菌落传播到新的位置。",
+            "en": "Why keep making an odor molecule? One clue comes from the soil food web. In 2020, Becher and colleagues reported in *Nature Microbiology* that geosmin and 2-MIB released by *Streptomyces* attract springtails, small soil arthropods. Once drawn in by the odor, the springtails contact bacterial colonies and pick up spores; in the experiments, attracted springtails carried culturable *Streptomyces* and later spread colonies to new places."
+          },
+          {
+            "zh": "把这两件事放在一起，土腥味就不只是“土被雨打湿”的副产品：它可能是微生物借动物搭车的一种繁殖策略。这里要收紧结论。实验主要是在实验室微宇宙和温室条件下完成，说明的是一条可行的传播路径，不等于野外每一团土臭素都在“指挥”跳虫，也不能把雨后深吸一口气说成闻到了链霉菌的求救信号。",
+            "en": "Put the two findings together, and the earthy smell becomes more than a by-product of wet soil: it may be part of a microbial strategy for catching a ride with animals. The conclusion needs tightening. The experiments were mainly done in laboratory microcosms and greenhouse conditions, showing a plausible dispersal route. It does not prove that every outdoor plume of geosmin is “directing” springtails, nor should a deep breath after rain be imagined as hearing *Streptomyces* cry for help."
+          }
+        ]
+      },
+      {
+        "headingZh": "鼻子很灵，但“闻得到”不等于“空气安全”",
+        "headingEn": "A Sharp Nose Is Not an Air-Quality Certificate",
+        "pairs": [
+          {
+            "zh": "人对土臭素确实敏感。饮用水研究和感官测试常把其水中察觉阈值放在每升几纳克到十几纳克的量级，具体数值会随检测方法、水温和受试者而变化。这个浓度低得惊人：把几纳克土臭素分散在一升水里，许多人已经能把它从背景中挑出来。嗅觉不是精密仪器，却能在极低浓度下先发出“这里有微生物活动”的提示。",
+            "en": "Humans are genuinely sensitive to geosmin. Water-quality studies and sensory tests often place its detection threshold in water at a few to roughly ten nanograms per litre, with values varying by method, water temperature, and participant. The concentration is remarkably low: disperse a few nanograms of geosmin in a litre of water and many people can pick it out from the background. The nose is not a precision instrument, but it can flag “microbial activity here” at extremely low concentrations."
+          },
+          {
+            "zh": "实用建议很简单：把雨后的土味当作环境线索，而不是卫生结论。户外短暂的土腥味通常无需处理；如果室内持续出现土腥味、霉味，或墙面、窗边、空调出风口附近有潮湿斑块，应先查漏水和霉菌，别用香氛把它盖住。土臭素本身不是判断病原体或污染物的指标，气味强弱也不能告诉你空气里到底有多少细菌。",
+            "en": "The practical advice is simple: treat the smell after rain as an environmental clue, not a hygiene verdict. A brief earthy smell outdoors usually needs no action. If an earthy or musty odor persists indoors, or damp patches appear on walls, window frames, or around air-conditioning vents, look for water intrusion and mold instead of covering it with fragrance. Geosmin is not by itself an indicator of pathogens or pollutants, and odor intensity cannot tell you how many bacteria are in the air."
+          }
+        ]
+      }
+    ],
+    "closing": [],
+    "sources": [
+      {
+        "label": "Bear, I. J., & Thomas, R. G. (1964). Nature of argillaceous odour. *Nature*, 201, 993–995. DOI: 10.1038/201993a0."
+      },
+      {
+        "label": "Bear, I. J., & Thomas, R. G. (1966). Petrichor and plant growth. *Nature*, 209, 33–35. DOI: 10.1038/209033a0."
+      },
+      {
+        "label": "Gerber, N. N., & Lechevalier, H. A. (1965). Geosmin, an earthy-smelling substance isolated from actinomycetes. *Applied Microbiology*, 13(6), 935–938. PMID: 5867654."
+      },
+      {
+        "label": "Jiang, J., He, X., & Cane, D. E. (2007). Biosynthesis of the earthy odorant geosmin by a bifunctional *Streptomyces coelicolor* enzyme. *Nature Chemical Biology*, 3, 711–715. DOI: 10.1038/nchembio.2007.29."
+      },
+      {
+        "label": "Joung, Y. S., Ge, Z., & Buie, C. R. (2017). Bioaerosol generation by raindrops on soil. *Nature Communications*, 8, 14659. DOI: 10.1038/ncomms14659."
+      },
+      {
+        "label": "Becher, P. G., Verschut, V., Bibb, M. J., et al. (2020). Developmentally regulated volatiles geosmin and 2-methylisoborneol attract a soil arthropod to *Streptomyces* bacteria promoting spore dispersal. *Nature Microbiology*, 5, 821–829. DOI: 10.1038/s41564-020-0697-x."
+      },
+      {
+        "label": "Busby, R. R., Conrady, M. W., Jo, K. D., & Cropek, D. M. (2023). Characterising earth scent. *Environmental Chemistry*, 20(5), 226–234. DOI: 10.1071/EN23087."
+      }
+    ],
+    "layout": "standard"
+  },
+  {
     "slug": "2026-12-29",
     "date": "2026-12-29",
     "titleZh": "鸡皮疙瘩不是皮肤在发抖，是毛囊被一根小肌肉拉了起来",
