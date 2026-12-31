@@ -1,5 +1,92 @@
 [
   {
+    "slug": "2027-01-01",
+    "date": "2027-01-01",
+    "titleZh": "猫舌头像砂纸，那些小刺其实是中空的",
+    "titleEn": "A Cat's Tongue Is Like Sandpaper — Those Spines Are Actually Hollow",
+    "category": "body-senses",
+    "tags": [
+      "猫舌头",
+      "中空乳突",
+      "唾液"
+    ],
+    "cover": {
+      "src": "/covers/2027-01-01.webp",
+      "alt": "猫舌头为什么像砂纸：290根中空乳突、4.1微升唾液与猫科梳理机制"
+    },
+    "readingMinutes": 4,
+    "sourceCount": 4,
+    "intro": [],
+    "sections": [
+      {
+        "headingZh": "把舌头放进 CT 机",
+        "headingEn": "Putting a Tongue in a CT Scanner",
+        "pairs": [
+          {
+            "zh": "被猫舔过手背的人都知道那种感觉：粗糙，带一点扎，像一张会动的砂纸。通常的解释是“猫舌头上长着倒刺”。这个说法只对了一半。2018 年，佐治亚理工学院的 Alexis C. Noel 与 David L. Hu 在《美国国家科学院院刊》（PNAS）发表《Cats use hollow papillae to wick saliva into fur》，把猫舌头放进 CT 扫描仪，又用高速摄影拍下梳理动作，还测了梳理时的力。他们看了六种猫科动物——家猫、短尾猫、美洲狮、雪豹、老虎和狮子——体重跨度约 30 倍。家猫舌头上的乳突平均长约 2.3 毫米，整个舌面大约有 290 根；每一根的尖端都不是实心的，而是有一个小小的空腔。研究者给它起了个名字：cavo papillae，中空乳突。",
+            "en": "Anyone who has been licked by a cat knows the feeling: rough, slightly prickly, like a moving piece of sandpaper. The usual explanation is \"cats have barbs on their tongues.\" That is only half right. In 2018, Alexis C. Noel and David L. Hu at Georgia Tech published \"Cats use hollow papillae to wick saliva into fur\" in PNAS. They put cat tongues in a CT scanner, filmed grooming with high-speed cameras, and measured the forces involved. They examined six species — domestic cat, bobcat, cougar, snow leopard, tiger, and lion — spanning roughly a 30-fold range in body weight. A domestic cat's papillae average about 2.3 mm long, and there are roughly 290 of them on the tongue; each one has a small hollow cavity at its tip. The researchers named them cavo papillae."
+          }
+        ]
+      },
+      {
+        "headingZh": "每根刺都是一根微型吸管",
+        "headingEn": "Each Spine Is a Tiny Straw",
+        "pairs": [
+          {
+            "zh": "空腔有多大？家猫的一根乳突大约能装 0.014 微升唾液，290 根加起来约 4.1 微升——还不到一滴眼药水的一半。这个数字看起来不起眼，机制却很巧：乳突从口腔里把唾液吸进空腔，舌头贴上毛皮时再把唾液放出来，顺着毛根往里送。研究者算过，这些空腔只占舌面唾液量的大约 5%，却足以把水送到毛发深处。与此同时，乳突朝后倒，像一把细齿梳，把脱落的毛、皮屑和灰尘从毛里带出来；乳突的根部是软的，毛被梳下来后容易从舌面脱落。早先的研究多把乳突当成实心的锥子，2018 年这项工作第一次把它们拆成“中空”的结构来看。",
+            "en": "How big is the cavity? One papilla on a domestic cat holds about 0.014 microliters of saliva; all 290 together hold roughly 4.1 microliters — less than half a drop from an eyedropper. The number sounds trivial, but the mechanism is clever: the papillae wick saliva out of the mouth into their cavities, and when the tongue presses against fur, the saliva is released and carried down toward the roots of the hairs. The authors calculated that the cavities hold only about 5% of the saliva on the tongue, yet that is enough to deliver liquid deep into the coat. At the same time, the rear-facing spines work like a fine comb, pulling out shed hair, dead skin, and dirt; the flexible base lets the hair slide off the tongue afterwards. Earlier work tended to treat the papillae as solid cones; the 2018 study was the first to take them apart as hollow structures."
+          }
+        ]
+      },
+      {
+        "headingZh": "从家猫到狮子，同一套梳子",
+        "headingEn": "One Comb, From House Cat to Lion",
+        "pairs": [
+          {
+            "zh": "这套结构并不是家猫独有的。Noel 和 Hu 比较的六种猫科动物，从不到 5 公斤的家猫到体重超过 150 公斤的狮子，乳突都带空腔。体型越大，乳突越长，舌面上的乳突数量也越多；狮子和老虎的乳突比家猫的长，但整体比例和梳理方式一致。研究背景里提到，猫醒着的时间里有相当大一部分花在舔毛上，接近四分之一。梳理不只是“讲卫生”：唾液蒸发能带走热量，朝后的乳突还能把毛发里的寄生虫和脏东西梳出来。作为验证，团队用 3D 打印做了一把仿生梳子，叫 TIGR（tongue-inspired grooming brush），上面排着弯曲的柔性小刺；测试中它梳理时受到的力比普通梳子小，也更容易清理。",
+            "en": "The structure is not unique to house cats. Across the six species Noel and Hu compared — from a domestic cat weighing under 5 kg to a lion of more than 150 kg — the papillae all had cavities. Larger animals had longer papillae and more of them; lions and tigers have longer spines than a house cat, but the overall proportions and the grooming motion are the same. The study's background notes that cats spend a substantial share of their waking hours grooming, close to a quarter. Grooming is not just hygiene: evaporating saliva helps carry away heat, and the rear-facing papillae comb parasites and debris out of the coat. As a test, the team 3D-printed a bioinspired brush called TIGR (tongue-inspired grooming brush), covered with curved, flexible spines; in their tests it needed less force than an ordinary brush and was easier to clean."
+          }
+        ]
+      },
+      {
+        "headingZh": "喝水是另一套物理",
+        "headingEn": "Drinking Is a Different Kind of Physics",
+        "pairs": [
+          {
+            "zh": "同一个舌头，喝水时用的却是另一套办法。2010 年，Pedro M. Reis、Sunghwan Jung、Jeffrey M. Aristoff 和 Roman Stocker 在《科学》发表《How cats lap: water uptake by Felis catus》。高速摄影显示，猫不是用舌头舀水，而是把舌尖弯下去，让舌背接触水面，然后迅速向上抬；水被粘性带着拉成一根水柱，在重力把它扯断之前，猫合上嘴把水柱截住。喝水的频率也不是随便定的：它由惯性和重力的平衡决定，并随体重变化，家猫大约每秒舔 4 次，狮子则更慢。研究者测量了猫科多个物种的舔水频率，发现这套规律从家猫到狮子都成立。",
+            "en": "The same tongue uses a different trick for drinking. In 2010, Pedro M. Reis, Sunghwan Jung, Jeffrey M. Aristoff, and Roman Stocker published \"How cats lap: water uptake by Felis catus\" in Science. High-speed video showed that cats do not scoop water; they curl the tongue so that its upper surface touches the water and then lift it rapidly. Water adheres to the tongue and is pulled up into a column, and the cat closes its jaws to capture the column before gravity breaks it. The lapping frequency is not arbitrary: it is set by the balance between inertia and gravity and scales with body mass. A domestic cat laps about four times per second; a lion is slower. The team measured lapping frequencies across the cat family and found the relationship held from house cats to lions."
+          }
+        ]
+      },
+      {
+        "headingZh": "证据边界与一条实用建议",
+        "headingEn": "Evidence Limits and a Practical Tip",
+        "pairs": [
+          {
+            "zh": "需要说明这项研究的边界。六种猫科动物的舌头样本来自已经死亡的个体，实验是在离体舌头和 3D 打印模型上做的，不是在每只活猫身上逐根测量；0.014 微升、290 根、4.1 微升是家猫的平均值，个体之间会有差异。“唾液蒸发帮助散热”是论文提出的一个合理推论，不是精确的热量账本；TIGR 也只是实验室里的原型，不是市售产品。实用建议很简单：猫花很多时间舔毛是正常的，但如果出现局部秃斑、皮肤发红或过度舔舐，就该去看兽医；长毛猫需要人帮忙梳毛，减少毛球；线头、细绳这类东西要收好，因为朝后的乳突让猫很难把吞进嘴里的线吐出来。被猫舔到破损的皮肤后，用肥皂和清水洗一下——猫唾液里可能带有多杀性巴氏杆菌等细菌，免疫力较弱的人尤其要注意。",
+            "en": "The limits of the study deserve a note. The tongues of the six species came from deceased animals, and the experiments were done on excised tongues and 3D-printed models rather than by measuring every papilla on every living cat. The 0.014-microliter cavity, the 290 papillae, and the 4.1-microliter total are domestic-cat averages; individuals vary. The idea that evaporating saliva helps with cooling is a reasonable inference the paper raises, not a precise heat budget, and TIGR is a laboratory prototype, not a product on shelves. The practical advice is simple. A cat spending a lot of time grooming is normal, but bald patches, red skin, or compulsive licking call for a vet visit. Long-haired cats need help with brushing to cut down on hairballs, and string, thread, and loose yarn should be put away, because the rear-facing papillae make it hard for a cat to spit out something it has swallowed. If a cat licks broken skin, wash it with soap and water — cat saliva can carry bacteria such as Pasteurella multocida, and people with weaker immune systems should be especially careful."
+          }
+        ]
+      }
+    ],
+    "closing": [],
+    "sources": [
+      {
+        "label": "Noel, A. C., & Hu, D. L. (2018). Cats use hollow papillae to wick saliva into fur. *Proceedings of the National Academy of Sciences*, 115(49). DOI: 10.1073/pnas.1809544115."
+      },
+      {
+        "label": "Reis, P. M., Jung, S., Aristoff, J. M., & Stocker, R. (2010). How cats lap: water uptake by *Felis catus*. *Science*, 330(6008), 1231–1234. DOI: 10.1126/science.1195421."
+      },
+      {
+        "label": "Georgia Tech. News release on the hollow papillae study, November 2018. (Grooming time, species list, and the TIGR prototype.)"
+      },
+      {
+        "label": "U.S. Centers for Disease Control and Prevention. \"Healthy Pets, Healthy People — Cats.\" Accessed 2027-01-01. (Pasteurella multocida and hygiene advice.)"
+      }
+    ],
+    "layout": "standard"
+  },
+  {
     "slug": "2026-12-31",
     "date": "2026-12-31",
     "titleZh": "爆米花不是“炸”开的，是玉米被自己那口气撑破了壳",
