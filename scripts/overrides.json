@@ -219,5 +219,15 @@
       "中空乳突",
       "唾液"
     ]
+  },
+  "2027-01-02": {
+    "category": "chem-materials",
+    "titleZh": "洋葱没有催泪瓦斯，它是在你切开的瞬间才制造的",
+    "titleEn": "Onions Don't Carry Tear Gas — They Make It the Moment You Cut",
+    "tags": [
+      "洋葱",
+      "催泪因子",
+      "蒜氨酸酶"
+    ]
   }
 }

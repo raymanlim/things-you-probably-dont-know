@@ -1,5 +1,99 @@
 [
   {
+    "slug": "2027-01-02",
+    "date": "2027-01-02",
+    "titleZh": "洋葱没有催泪瓦斯，它是在你切开的瞬间才制造的",
+    "titleEn": "Onions Don't Carry Tear Gas — They Make It the Moment You Cut",
+    "category": "chem-materials",
+    "tags": [
+      "洋葱",
+      "催泪因子",
+      "蒜氨酸酶"
+    ],
+    "cover": {
+      "src": "/covers/2027-01-02.webp",
+      "alt": "洋葱不是自带催泪瓦斯：切开后由催泪因子合酶合成的丙硫醛S-氧化物与快刀减少飞溅"
+    },
+    "readingMinutes": 6,
+    "sourceCount": 5,
+    "intro": [],
+    "sections": [
+      {
+        "headingZh": "完整的洋葱其实还没有“武装”",
+        "headingEn": "A Whole Onion Is Not Yet Armed",
+        "pairs": [
+          {
+            "zh": "把一颗完整的洋葱放在案板上，它不会让你流泪。切开之后，气味才突然冲出来。原因不是洋葱里预先装着一罐催泪气体，而是细胞里两样本来分开的东西在刀口处碰面了：前体物质异蒜氨酸（isoalliin）和酶蒜氨酸酶（alliinase）。在完整细胞里，前者主要待在细胞质，后者储存在液泡中，彼此见不到。刀把细胞壁和液泡切破，酶终于接触到前体，把它切成 1-丙烯基亚磺酸、丙酮酸和氨。1-丙烯基亚磺酸很不稳定，后面的反应很快接上。对植物来说，这不是为了惩罚厨师，而是一套受伤后才启动的防御系统：组织一破，气味和刺激性分子才出现。",
+            "en": "Put a whole onion on the cutting board and it will not make you cry. The smell arrives only after the knife goes in. The reason is not that an onion carries a preloaded canister of tear gas. It is that two things normally kept apart meet at the cut: the precursor isoalliin and the enzyme alliinase. In intact cells, the precursor is mainly in the cytoplasm and the enzyme is stored in vacuoles, so they do not meet. A knife breaks the cells and vacuoles, allowing the enzyme to reach the precursor and cleave it into 1-propenesulfenic acid, pyruvate, and ammonia. The sulfenic acid is unstable, and the next reaction follows quickly. For the plant, this is not punishment for the cook; it is a defense system that starts after injury. Once tissue is broken, the odor and irritating molecules appear."
+          }
+        ]
+      },
+      {
+        "headingZh": "2002 年才补上的那一步",
+        "headingEn": "The Missing Step Was Filled In in 2002",
+        "pairs": [
+          {
+            "zh": "很长一段时间里，人们知道洋葱切口会产生一种让眼睛难受的含硫挥发物，也知道蒜氨酸酶参与了前面的分解，却不知道最后一步是谁做的。2002 年，今井真介（S. Imai）和同事在《自然》发表短文《An onion enzyme that makes the eyes water》，报告了一种新的酶：催泪因子合酶（lachrymatory factor synthase，LFS）。它把 1-丙烯基亚磺酸转成（Z）-丙硫醛 S-氧化物（(Z)-propanethial S-oxide）。这个分子就是通常所说的“催泪因子”。它挥发到空气里，碰到眼表，刺激角膜和结膜的感觉神经末梢，触发反射性流泪。它和胡椒喷雾、军用催泪瓦斯不是同一种化学物质，但在厨房里扮演的角色很像：少量挥发物，足以让眼睛先投降。研究者还发现，把 LFS 的表达压低，可以得到切开时几乎不刺激眼睛的洋葱；不过那仍是实验材料，不是货架上的“无泪洋葱”。",
+            "en": "For a long time, researchers knew that a cut onion releases a sulfur-containing volatile that irritates the eyes, and they knew alliinase took part in the earlier breakdown. What they did not know was which enzyme performed the final step. In 2002, S. Imai and colleagues published the brief Nature communication \"An onion enzyme that makes the eyes water,\" reporting a new enzyme: lachrymatory factor synthase, or LFS. It converts 1-propenesulfenic acid into (Z)-propanethial S-oxide. That is the molecule usually called the lachrymatory factor. Once it volatilizes into the air and reaches the eye, it stimulates sensory nerve endings in the cornea and conjunctiva and triggers reflex tearing. It is not the same chemical as pepper spray or military tear gas, but its role in the kitchen is similar: a small amount of vapor is enough to make the eyes surrender first. The researchers also found that suppressing LFS expression could produce onions that caused little eye irritation when cut, though those were experimental plants, not a \"tearless onion\" on supermarket shelves."
+          }
+        ]
+      },
+      {
+        "headingZh": "2017 年，把催化现场拍成原子级结构",
+        "headingEn": "A 2017 Crystal Structure of the Catalytic Site",
+        "pairs": [
+          {
+            "zh": "知道酶的名字还不等于知道它怎么工作。1-丙烯基亚磺酸很容易继续反应，产物（Z）-丙硫醛 S-氧化物又挥发、又不稳定，直接做酶动力学实验很困难。2017 年，Josie A. Silvaroli 等人在《ACS Chemical Biology》报告了洋葱 LFS 的晶体结构：无配体形式分辨率到 1.40 Å，与底物类似物巴豆醇结合的复合物到 1.90 Å。结构显示，LFS 的折叠方式与植物中的 START 结构域蛋白相近，活性位点里有精氨酸、谷氨酸和酪氨酸等残基参与质子转移。作者据此提出一个分步催化模型：先形成碳负离子中间体，再完成双键重排，生成催泪因子。这项工作的意义在于，它把“洋葱里有个神秘酶”推进到了“这个酶可能怎样抓住不稳定的中间体、把它导向催泪产物”。模型仍有推测成分，但方向比单纯给酶起名字清楚多了。",
+            "en": "Knowing the enzyme's name is not the same as knowing how it works. 1-Propenesulfenic acid readily reacts further, and the product, (Z)-propanethial S-oxide, is both volatile and unstable, making direct enzyme-kinetics experiments difficult. In 2017, Josie A. Silvaroli and colleagues reported crystal structures of onion LFS in ACS Chemical Biology: the ligand-free form at 1.40 Å resolution and a complex with the substrate analogue crotyl alcohol at 1.90 Å. The structures showed that LFS adopts a fold related to plant START-domain proteins, with active-site residues including arginine, glutamate, and tyrosine taking part in proton transfer. The authors proposed a stepwise mechanism involving a carbanion intermediate and a rearrangement of the double bond to form the lachrymatory factor. The advance is that \"an onion has a mysterious enzyme\" became \"here is how the enzyme may hold an unstable intermediate and steer it toward the tear-producing product.\" The mechanism remains a model, with some inference, but it is much clearer than a name alone."
+          }
+        ]
+      },
+      {
+        "headingZh": "刀越钝、手越快，飞溅的汁液越多",
+        "headingEn": "Blunter and Faster Means More Ejected Droplets",
+        "pairs": [
+          {
+            "zh": "切洋葱时，除了挥发物，还有另一层物理：汁液会被刀挤成液滴，甩到空气里。2025 年，Zixuan Wu 等人在《美国国家科学院院刊》（PNAS）发表《Droplet outbursts from onion cutting》，用高速粒子追踪和数字图像相关法拍摄切洋葱的过程。他们看到液滴不是一次性喷出，而是分两段：先是洋葱表层组织受压后发生高速喷发，随后空气中的液丝再断裂成较慢的液滴。刀越钝，或者切得越快，喷出的液滴数量和能量都明显增加。原因在于洋葱坚韧的表皮像一层屏障，阻碍裂纹扩展，使下面的叶肉先被压紧，积累更多能量，最后突然破裂。刀刃锋利时，组织更容易被干净地切开，液滴更少，速度也更慢。研究者关心的一部分风险是厨房里的病原体随汁液飞溅；对流泪这件事，它至少解释了为什么一把钝刀会让案板周围更“热闹”。需要分清的是，这篇论文测的是液滴，不是人的泪腺反应；而真正刺激眼睛的（Z）-丙硫醛 S-氧化物本身是挥发物，快刀也不能让化学合成完全停止。",
+            "en": "Cutting an onion also involves a second layer of physics: juice is squeezed into droplets and thrown into the air. In 2025, Zixuan Wu and colleagues published \"Droplet outbursts from onion cutting\" in PNAS, using high-speed particle-tracking velocimetry and digital image correlation to film the process. They found that droplets do not leave in one burst. There is first a high-speed ejection driven by pressurization of the onion's outer tissue layer, followed by slower fragmentation of liquid ligaments in the air. A blunter blade or a faster cut significantly increases both the number and energy of ejected droplets. The reason is that the onion's tough epidermis acts as a barrier to fracture, allowing the mesophyll underneath to be compressed before it ruptures suddenly. A sharp blade cuts tissue more cleanly, producing fewer and slower droplets. Part of the researchers' concern was kitchen pathogens traveling in splashed juice; for the crying problem, it helps explain why a dull knife makes the area around the board busier. The distinction matters: this paper measured droplets, not human tear-gland responses, and the actual eye irritant, (Z)-propanethial S-oxide, is a volatile molecule. A sharp knife cannot stop the chemistry entirely."
+          }
+        ]
+      },
+      {
+        "headingZh": "快刀、冷藏和通风，能帮你多少",
+        "headingEn": "How Much Do a Sharp Knife, Chilling, and Ventilation Help?",
+        "pairs": [
+          {
+            "zh": "把证据分开看，最实在的一条是磨刀。2025 年 PNAS 的实验直接显示，锋利刀刃能减少被挤出的液滴数量和速度，也会减少汁液飞溅；这不能保证不流泪，却是少数有高速摄影数据支持的厨房操作。冷藏洋葱也有道理：低温会减慢酶反应，也会降低挥发物的蒸气压，所以提前冷藏一段时间可能让刺激来得慢一些。但这是基于反应动力学的合理推断，不是大型人体试验给出的保证；洋葱回温、细胞继续破裂后，反应仍会进行。切的时候靠近抽油烟机或开着的窗，让含硫气体尽快离开呼吸带，也是降低暴露的常识性做法。至于把洋葱泡在水里、嘴里含火柴、戴泳镜，效果因做法而异，其中一些还会让刀变滑，没必要为了少流几滴泪增加割伤风险。",
+            "en": "Separate the evidence and the most solid item is sharpening the knife. The 2025 PNAS experiments directly showed that a sharp edge reduces the number and speed of ejected droplets and cuts down splashing. That is not a guarantee of dry eyes, but it is one of the few kitchen actions supported by high-speed imaging. Chilling an onion also has a rationale: lower temperature slows enzyme reactions and lowers the vapor pressure of volatile compounds, so a spell in the refrigerator may delay the irritation. But that is a reasonable inference from reaction kinetics, not a guarantee from large human trials. Once the onion warms and cells keep breaking, the reaction still proceeds. Cutting near a range hood or an open window so sulfur-containing vapors leave the breathing zone quickly is also a sensible way to reduce exposure. As for soaking the onion in water, holding a match in your mouth, or wearing swimming goggles, results vary and some tricks make the knife slippery. There is little reason to add a cut risk just to save a few tears."
+          },
+          {
+            "zh": "如果眼睛已经开始刺痛，先离开蒸汽，眨几次眼，用清洁、不烫的水轻轻冲洗，别用手揉；揉眼会把刺激物和可能的汁液带进更敏感的眼表。NHS 的眼伤建议也强调不要揉眼，并用清洁凉水冲洗。多数洋葱刺激是短暂的；如果疼痛持续、视力发生变化、怕光或明显红肿，就不该继续硬撑，而应按眼伤处理并寻求医疗帮助。最后补一个证据边界：洋葱的这套系统并不是“一把锁、一把钥匙”那么简单。2024 年 Cho 等人在《Frontiers in Plant Science》报告，一个洋葱基因组里有 64 个蒜氨酸酶基因和 29 个 LFS 相关蛋白，部分蒜氨酸酶带液泡定位信号，部分不带；完整细胞里也可能有少量胞质反应。我们熟悉的那条“切开才混合”的主线仍然成立，但真实植物里的调控更像一张有多条支路的网络。",
+            "en": "If your eyes are already stinging, step away from the vapor, blink a few times, and gently rinse with clean water that is not hot. Do not rub: rubbing can move the irritant and any juice onto more sensitive parts of the eye surface. NHS eye-injury guidance also says not to rub the eye and to wash it with clean, cool water. Most onion irritation is brief; if pain persists, vision changes, or there is marked redness, swelling, or sensitivity to light, do not keep pushing through. Treat it as an eye injury and seek medical help. One final evidence boundary: the onion system is not as simple as one lock and one key. In 2024, Cho and colleagues reported in Frontiers in Plant Science that one onion genome encoded 64 alliinase genes and 29 LFS-related proteins, with some alliinases carrying a vacuole-targeting signal and others not. Intact cells may also have a small amount of cytosolic reaction. The familiar main line — cutting mixes the ingredients — still holds, but the real regulation looks more like a network with several branches."
+          }
+        ]
+      }
+    ],
+    "closing": [],
+    "sources": [
+      {
+        "label": "Imai, S., Tsuge, N., Tomotake, M., Nagatome, Y., Sawada, H., Nagata, T., & Kumagai, H. (2002). An onion enzyme that makes the eyes water. *Nature*, 419(6908), 685. DOI: 10.1038/419685a."
+      },
+      {
+        "label": "Silvaroli, J. A., Pleshinger, M. J., Banerjee, S., Kiser, P. D., & Golczak, M. (2017). Enzyme that makes you cry — crystal structure of lachrymatory factor synthase from *Allium cepa*. *ACS Chemical Biology*, 12(9), 2296–2304. DOI: 10.1021/acschembio.7b00336."
+      },
+      {
+        "label": "Wu, Z., Hooshanginejad, A., Wang, W., Hui, C.-Y., & Jung, S. (2025). Droplet outbursts from onion cutting. *Proceedings of the National Academy of Sciences*, 122(42), e2512779122. DOI: 10.1073/pnas.2512779122."
+      },
+      {
+        "label": "Cho, H., Park, J. Y., Kim, D. H., Han, J., Natesan, K., Choi, M. S., Lee, S. K., Kim, J., Cho, K., & Ahn, B. O. (2024). Understanding the defense mechanism of *Allium* plants through the onion isoallicin-omics study. *Frontiers in Plant Science*, 15, 1488553. DOI: 10.3389/fpls.2024.1488553."
+      },
+      {
+        "label": "NHS. \"Eye injuries.\" Page last reviewed 12 March 2026. https://www.nhs.uk/conditions/eye-injuries/ (No rubbing, clean water, and when to seek help.)"
+      }
+    ],
+    "layout": "standard"
+  },
+  {
     "slug": "2027-01-01",
     "date": "2027-01-01",
     "titleZh": "猫舌头像砂纸，那些小刺其实是中空的",
